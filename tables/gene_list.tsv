@@ -1,0 +1,361 @@
+gene_id	kind	class	expression_site	product	runs_detected	highest_unique_cpm	analysed
+Tb927.6.450	procyclin	procyclin		PARP, procyclic form specific polypeptide B1-alpha precursor, EP3-2 procyclin, procyclic acidic repetitive protein A.beta, procyclin B1- alpha, procyclin PARP A	356	259.83	yes
+Tb927.6.480	procyclin	procyclin		EP3-2 procyclin, surface protein EP3-2 procyclin precursor, procyclic form specific polypeptide A-beta precursor, surface protein EP3-2, PARP A-beta	368	83.35	yes
+Tb927.6.510	procyclin	procyclin		GPEET procyclin	379	5313.66	yes
+Tb927.6.520	procyclin	procyclin		EP3-2 procyclin	379	857.13	yes
+Tb927.10.10250	procyclin	procyclin		EP2 procyclin	379	360.36	yes
+Tb927.10.10260	procyclin	procyclin		EP1 procyclin	379	1329.85	yes
+gene_Tb427VSG-2	VSG	expression-site VSG	BES1	VSG-2	372	410259.17	yes
+gene_Tb427VSG-11	VSG	expression-site VSG	BES15	VSG-11	372	70144.95	yes
+gene_Tb427VSG-3	VSG	expression-site VSG	BES7	VSG-3	337	130062.13	yes
+gene_Tb427VSG-6	VSG	expression-site VSG	BES3	VSG-6	366	19760.88	yes
+gene_Tb427VSG-8	VSG	expression-site VSG	BES12	VSG-8	373	10731.00	yes
+gene_Tb427VSG-9	VSG	expression-site VSG	BES2	VSG-9	331	149037.40	yes
+gene_Tb427VSG-17	VSG	expression-site VSG		VSG-17	366	9365.52	yes
+gene_Tb427VSG-13	VSG	expression-site VSG	BES17	VSG-13	330	653.95	yes
+gene_Tb427VSG-18	VSG	expression-site VSG	BES5	VSG-18	356	7048.25	yes
+gene_Tb427VSG-21	VSG	expression-site VSG	BES4	VSG-21	271	737.67	yes
+gene_Tb427VSG-14	VSG	expression-site VSG	BES8	VSG-14	377	5337.95	yes
+gene_Tb427VSG-15	VSG	expression-site VSG	BES10	VSG-15	337	11893.27	yes
+gene_Tb427VSG-19	VSG	expression-site VSG	BES14	VSG-19	6	1.77	yes
+gene_Tb427VSG-397	VSG	metacyclic VSG		VSG-397	379	2238.68	yes
+gene_Tb427VSG-531	VSG	metacyclic VSG		VSG-531	379	6958.93	yes
+gene_Tb427VSG-653	VSG	metacyclic VSG		VSG-653	376	7300.46	yes
+gene_Tb427VSG-1954	VSG	metacyclic VSG		VSG-1954	378	1674.61	yes
+gene_Tb427VSG-631	VSG	metacyclic VSG		VSG-631	373	943.55	yes
+gene_Tb427VSG-23	VSG	minichromosomal VSG		VSG-23	10	2.61	yes
+gene_Tb427VSG-649	VSG	minichromosomal VSG		VSG-649	9	3.03	yes
+gene_Tb427VSG-1117	VSG	minichromosomal VSG		VSG-1117	0	0.66	no
+gene_Tb427VSG-25	VSG	minichromosomal VSG		VSG-25	13	45.08	yes
+gene_Tb427VSG-476	VSG	minichromosomal VSG		VSG-476	0	0.43	no
+gene_Tb427VSG-637	VSG	minichromosomal VSG		VSG-637	0	0.77	no
+gene_Tb427VSG-663	VSG	minichromosomal VSG		VSG-663	0	0.98	no
+gene_Tb427VSG-671	VSG	minichromosomal VSG		VSG-671	2	1.16	yes
+gene_Tb427VSG-503	VSG	minichromosomal VSG		VSG-503	1	1.28	no
+gene_Tb427VSG-575	VSG	minichromosomal VSG		VSG-575	5	1.60	yes
+gene_Tb427VSG-643	VSG	minichromosomal VSG		VSG-643	0	0.79	no
+gene_Tb427VSG-717	VSG	minichromosomal VSG		VSG-717	0	0.50	no
+gene_Tb427VSG-2117	VSG	minichromosomal VSG		VSG-2117	16	17.34	yes
+gene_Tb427VSG-666	VSG	minichromosomal VSG		VSG-666	0	0.92	no
+gene_Tb427VSG-558	VSG	array VSG		VSG-558	15	5.84	yes
+gene_Tb427VSG-652	VSG	array VSG		VSG-652	20	21.24	yes
+gene_Tb427VSG-323	VSG	array VSG		VSG-323	15	41.17	yes
+gene_Tb427VSG-366	VSG	array VSG		VSG-366	35	267.42	yes
+gene_Tb427VSG-415	VSG	array VSG		VSG-415	19	61.49	yes
+gene_Tb427VSG-465	VSG	array VSG		VSG-465	13	19.50	yes
+gene_Tb427VSG-517	VSG	array VSG		VSG-517	19	19.94	yes
+gene_Tb427VSG-559	VSG	array VSG		VSG-559	194	291.69	yes
+gene_Tb427VSG-499	VSG	array VSG		VSG-499	16	20.37	yes
+gene_Tb427VSG-551	VSG	array VSG		VSG-551	20	78.45	yes
+gene_Tb427VSG-591	VSG	array VSG		VSG-591	18	9.10	yes
+gene_Tb427VSG-642	VSG	array VSG		VSG-642	165	1648.28	yes
+gene_Tb427VSG-318	VSG	array VSG		VSG-318	25	257.45	yes
+gene_Tb427VSG-552	VSG	array VSG		VSG-552	10	3.22	yes
+gene_Tb427VSG-396	VSG	array VSG		VSG-396	5	6.07	yes
+gene_Tb427VSG-488	VSG	array VSG		VSG-488	19	31.21	yes
+gene_Tb427VSG-581	VSG	array VSG		VSG-581	22	27.31	yes
+gene_Tb427VSG-745	VSG	array VSG		VSG-745	19	11.70	yes
+gene_Tb427VSG-306	VSG	array VSG		VSG-306	26	606.35	yes
+gene_Tb427VSG-301	VSG	array VSG		VSG-301	29	57.21	yes
+gene_Tb427VSG-347	VSG	array VSG		VSG-347	28	18.64	yes
+gene_Tb427VSG-394	VSG	array VSG		VSG-394	19	136.15	yes
+gene_Tb427VSG-440	VSG	array VSG		VSG-440	39	158.63	yes
+gene_Tb427VSG-486	VSG	array VSG		VSG-486	21	30.77	yes
+gene_Tb427VSG-537	VSG	array VSG		VSG-537	16	19.07	yes
+gene_Tb427VSG-578	VSG	array VSG		VSG-578	31	311.19	yes
+gene_Tb427VSG-689	VSG	array VSG		VSG-689	33	28.17	yes
+gene_Tb427VSG-303	VSG	array VSG		VSG-303	10	31.21	yes
+gene_Tb427VSG-406	VSG	array VSG		VSG-406	17	25.14	yes
+gene_Tb427VSG-496	VSG	array VSG		VSG-496	10	2.54	yes
+gene_Tb427VSG-550	VSG	array VSG		VSG-550	2	6.50	yes
+gene_Tb427VSG-317	VSG	array VSG		VSG-317	189	64.58	yes
+gene_Tb427VSG-359	VSG	array VSG		VSG-359	19	40.74	yes
+gene_Tb427VSG-407	VSG	array VSG		VSG-407	19	11.85	yes
+gene_Tb427VSG-454	VSG	array VSG		VSG-454	0	0.00	no
+gene_Tb427VSG-489	VSG	array VSG		VSG-489	29	42.47	yes
+gene_Tb427VSG-543	VSG	array VSG		VSG-543	19	16.04	yes
+gene_Tb427VSG-583	VSG	array VSG		VSG-583	22	25.57	yes
+gene_Tb427VSG-784	VSG	array VSG		VSG-784	26	91.88	yes
+gene_Tb427VSG-446	VSG	array VSG		VSG-446	19	38.57	yes
+gene_Tb427VSG-536	VSG	array VSG		VSG-536	22	84.79	yes
+gene_Tb427VSG-577	VSG	array VSG		VSG-577	14	6.42	yes
+gene_Tb427VSG-545	VSG	array VSG		VSG-545	165	621.69	yes
+gene_Tb427VSG-585	VSG	array VSG		VSG-585	5	3.26	yes
+gene_Tb427VSG-633	VSG	array VSG		VSG-633	21	17.01	yes
+gene_Tb427VSG-309	VSG	array VSG		VSG-309	16	6.50	yes
+gene_Tb427VSG-401	VSG	array VSG		VSG-401	19	45.94	yes
+gene_Tb427VSG-448	VSG	array VSG		VSG-448	0	0.42	no
+gene_Tb427VSG-617	VSG	array VSG		VSG-617	16	20.37	yes
+gene_Tb427VSG-469	VSG	array VSG		VSG-469	110	81.92	yes
+gene_Tb427VSG-521	VSG	array VSG		VSG-521	19	23.84	yes
+gene_Tb427VSG-606	VSG	array VSG		VSG-606	34	99.25	yes
+gene_Tb427VSG-658	VSG	array VSG		VSG-658	16	28.17	yes
+gene_Tb427VSG-523	VSG	array VSG		VSG-523	13	15.17	yes
+gene_Tb427VSG-564	VSG	array VSG		VSG-564	20	17.77	yes
+gene_Tb427VSG-608	VSG	array VSG		VSG-608	4	4.33	yes
+gene_Tb427VSG-661	VSG	array VSG		VSG-661	18	12.57	yes
+gene_Tb427VSG-332	VSG	array VSG		VSG-332	3	7.37	yes
+gene_Tb427VSG-378	VSG	array VSG		VSG-378	18	16.04	yes
+gene_Tb427VSG-423	VSG	array VSG		VSG-423	31	39.44	yes
+gene_Tb427VSG-473	VSG	array VSG		VSG-473	19	26.00	yes
+gene_Tb427VSG-565	VSG	array VSG		VSG-565	26	29.04	yes
+gene_Tb427VSG-601	VSG	array VSG		VSG-601	26	19.73	yes
+gene_Tb427VSG-654	VSG	array VSG		VSG-654	222	42.99	yes
+gene_Tb427VSG-367	VSG	array VSG		VSG-367	22	30.34	yes
+gene_Tb427VSG-466	VSG	array VSG		VSG-466	23	46.38	yes
+gene_Tb427VSG-518	VSG	array VSG		VSG-518	25	2.00	yes
+gene_Tb427VSG-560	VSG	array VSG		VSG-560	18	84.95	yes
+gene_Tb427VSG-602	VSG	array VSG		VSG-602	15	9.10	yes
+gene_Tb427VSG-656	VSG	array VSG		VSG-656	20	211.51	yes
+gene_Tb427VSG-610	VSG	array VSG		VSG-610	23	63.71	yes
+gene_Tb427VSG-535	VSG	array VSG		VSG-535	16	37.71	yes
+gene_Tb427VSG-623	VSG	array VSG		VSG-623	16	89.72	yes
+gene_Tb427VSG-674	VSG	array VSG		VSG-674	17	7.37	yes
+gene_Tb427VSG-343	VSG	array VSG		VSG-343	38	155.60	yes
+gene_Tb427VSG-389	VSG	array VSG		VSG-389	32	109.22	yes
+gene_Tb427VSG-439	VSG	array VSG		VSG-439	8	10.40	yes
+gene_Tb427VSG-333	VSG	array VSG		VSG-333	29	93.62	yes
+gene_Tb427VSG-379	VSG	array VSG		VSG-379	20	25.57	yes
+gene_Tb427VSG-475	VSG	array VSG		VSG-475	16	12.25	yes
+gene_Tb427VSG-525	VSG	array VSG		VSG-525	23	21.67	yes
+gene_Tb427VSG-566	VSG	array VSG		VSG-566	86	112.69	yes
+gene_Tb427VSG-611	VSG	array VSG		VSG-611	19	25.14	yes
+gene_Tb427VSG-380	VSG	array VSG		VSG-380	49	31.64	yes
+gene_Tb427VSG-644	VSG	array VSG		VSG-644	13	7.37	yes
+gene_Tb427VSG-319	VSG	array VSG		VSG-319	14	7.80	yes
+gene_Tb427VSG-410	VSG	array VSG		VSG-410	17	64.58	yes
+gene_Tb427VSG-457	VSG	array VSG		VSG-457	2	3.89	yes
+gene_Tb427VSG-553	VSG	array VSG		VSG-553	29	39.44	yes
+gene_Tb427VSG-593	VSG	array VSG		VSG-593	23	518.80	yes
+gene_Tb427VSG-490	VSG	array VSG		VSG-490	20	23.84	yes
+gene_Tb427VSG-544	VSG	array VSG		VSG-544	6	3.13	yes
+gene_Tb427VSG-824	VSG	array VSG		VSG-824	5	1.53	yes
+gene_Tb427VSG-308	VSG	array VSG		VSG-308	18	34.24	yes
+gene_Tb427VSG-352	VSG	array VSG		VSG-352	174	257.45	yes
+gene_Tb427VSG-491	VSG	array VSG		VSG-491	19	6.94	yes
+gene_Tb427VSG-546	VSG	array VSG		VSG-546	0	0.35	no
+gene_Tb427VSG-385	VSG	array VSG		VSG-385	0	0.87	no
+gene_Tb427VSG-432	VSG	array VSG		VSG-432	17	29.91	yes
+gene_Tb427VSG-482	VSG	array VSG		VSG-482	42	54.18	yes
+gene_Tb427VSG-533	VSG	array VSG		VSG-533	14	6.07	yes
+gene_Tb427VSG-573	VSG	array VSG		VSG-573	8	5.20	yes
+gene_Tb427VSG-619	VSG	array VSG		VSG-619	15	8.25	yes
+gene_Tb427VSG-683	VSG	array VSG		VSG-683	15	7.62	yes
+gene_Tb427VSG-614	VSG	array VSG		VSG-614	16	20.37	yes
+gene_Tb427VSG-669	VSG	array VSG		VSG-669	16	4.10	yes
+gene_Tb427VSG-337	VSG	array VSG		VSG-337	2	2.17	yes
+gene_Tb427VSG-431	VSG	array VSG		VSG-431	6	12.14	yes
+gene_Tb427VSG-532	VSG	array VSG		VSG-532	84	397.88	yes
+gene_Tb427VSG-572	VSG	array VSG		VSG-572	16	29.04	yes
+gene_Tb427VSG-522	VSG	array VSG		VSG-522	55	76.07	yes
+gene_Tb427VSG-563	VSG	array VSG		VSG-563	13	15.60	yes
+gene_Tb427VSG-660	VSG	array VSG		VSG-660	18	19.50	yes
+gene_Tb427VSG-376	VSG	array VSG		VSG-376	19	13.00	yes
+gene_Tb427VSG-472	VSG	array VSG		VSG-472	13	9.54	yes
+gene_Tb427VSG-311	VSG	array VSG		VSG-311	21	145.19	yes
+gene_Tb427VSG-357	VSG	array VSG		VSG-357	3	2.17	yes
+gene_Tb427VSG-405	VSG	array VSG		VSG-405	10	6.07	yes
+gene_Tb427VSG-495	VSG	array VSG		VSG-495	95	42.08	yes
+gene_Tb427VSG-549	VSG	array VSG		VSG-549	10	4.77	yes
+gene_Tb427VSG-588	VSG	array VSG		VSG-588	9	9.10	yes
+gene_Tb427VSG-638	VSG	array VSG		VSG-638	19	21.24	yes
+gene_Tb427VSG-358	VSG	array VSG		VSG-358	18	123.52	yes
+gene_Tb427VSG-433	VSG	array VSG		VSG-433	30	113.99	yes
+gene_Tb427VSG-483	VSG	array VSG		VSG-483	17	9.54	yes
+gene_Tb427VSG-534	VSG	array VSG		VSG-534	25	78.01	yes
+gene_Tb427VSG-574	VSG	array VSG		VSG-574	18	9.54	yes
+gene_Tb427VSG-673	VSG	array VSG		VSG-673	17	7.70	yes
+gene_Tb427VSG-387	VSG	array VSG		VSG-387	18	9.54	yes
+gene_Tb427VSG-434	VSG	array VSG		VSG-434	3	3.90	yes
+gene_Tb427VSG-484	VSG	array VSG		VSG-484	37	13.44	yes
+gene_Tb427VSG-327	VSG	array VSG		VSG-327	14	9.97	yes
+gene_Tb427VSG-418	VSG	array VSG		VSG-418	0	0.08	no
+gene_Tb427VSG-468	VSG	array VSG		VSG-468	14	14.74	yes
+gene_Tb427VSG-605	VSG	array VSG		VSG-605	19	173.97	yes
+gene_Tb427VSG-471	VSG	array VSG		VSG-471	20	25.57	yes
+gene_Tb427VSG-348	VSG	array VSG		VSG-348	9	171.73	yes
+gene_Tb427VSG-441	VSG	array VSG		VSG-441	54	35.11	yes
+gene_Tb427VSG-579	VSG	array VSG		VSG-579	20	12.14	yes
+gene_Tb427VSG-694	VSG	array VSG		VSG-694	20	9.97	yes
+gene_Tb427VSG-386	VSG	array VSG		VSG-386	0	0.92	no
+gene_Tb427VSG-569	VSG	array VSG		VSG-569	18	21.67	yes
+gene_Tb427VSG-613	VSG	array VSG		VSG-613	11	5.20	yes
+gene_Tb427VSG-668	VSG	array VSG		VSG-668	14	8.23	yes
+gene_Tb427VSG-336	VSG	array VSG		VSG-336	154	415.65	yes
+gene_Tb427VSG-383	VSG	array VSG		VSG-383	20	39.87	yes
+gene_Tb427VSG-429	VSG	array VSG		VSG-429	72	66.31	yes
+gene_Tb427VSG-479	VSG	array VSG		VSG-479	25	42.04	yes
+gene_Tb427VSG-529	VSG	array VSG		VSG-529	45	16.47	yes
+gene_Tb427VSG-570	VSG	array VSG		VSG-570	90	332.00	yes
+gene_Tb427VSG-320	VSG	array VSG		VSG-320	21	728.14	yes
+gene_Tb427VSG-411	VSG	array VSG		VSG-411	60	8.21	yes
+gene_Tb427VSG-510	VSG	array VSG		VSG-510	31	397.01	yes
+gene_Tb427VSG-554	VSG	array VSG		VSG-554	19	29.04	yes
+gene_Tb427VSG-594	VSG	array VSG		VSG-594	84	401.78	yes
+gene_Tb427VSG-650	VSG	array VSG		VSG-650	25	68.05	yes
+gene_Tb427VSG-363	VSG	array VSG		VSG-363	28	117.89	yes
+gene_Tb427VSG-427	VSG	array VSG		VSG-427	16	27.86	yes
+gene_Tb427VSG-477	VSG	array VSG		VSG-477	57	47.24	yes
+gene_Tb427VSG-527	VSG	array VSG		VSG-527	10	12.57	yes
+gene_Tb427VSG-568	VSG	array VSG		VSG-568	24	35.11	yes
+gene_Tb427VSG-612	VSG	array VSG		VSG-612	58	66.31	yes
+gene_Tb427VSG-335	VSG	array VSG		VSG-335	16	16.90	yes
+gene_Tb427VSG-382	VSG	array VSG		VSG-382	59	106.45	yes
+gene_Tb427VSG-478	VSG	array VSG		VSG-478	72	20.49	yes
+gene_Tb427VSG-586	VSG	array VSG		VSG-586	43	99.25	yes
+gene_Tb427VSG-310	VSG	array VSG		VSG-310	0	0.25	no
+gene_Tb427VSG-355	VSG	array VSG		VSG-355	70	28.18	yes
+gene_Tb427VSG-449	VSG	array VSG		VSG-449	19	24.27	yes
+gene_Tb427VSG-494	VSG	array VSG		VSG-494	20	24.03	yes
+gene_Tb427VSG-636	VSG	array VSG		VSG-636	317	1376.96	yes
+gene_Tb427VSG-412	VSG	array VSG		VSG-412	27	68.48	yes
+gene_Tb427VSG-462	VSG	array VSG		VSG-462	34	49.33	yes
+gene_Tb427VSG-556	VSG	array VSG		VSG-556	18	13.00	yes
+gene_Tb427VSG-651	VSG	array VSG		VSG-651	41	128.72	yes
+gene_Tb427VSG-364	VSG	array VSG		VSG-364	99	1031.10	yes
+gene_Tb427VSG-464	VSG	array VSG		VSG-464	24	19.07	yes
+gene_Tb427VSG-16	VSG	expression-site VSG	BES11	VSG-16	191	437.75	yes
+gene-Tb427.BES40.2	ESAG	ESAG	BES1	expression site-associated gene 7 (ESAG7) protein	370	7867.63	yes
+gene-Tb427.BES40.3	ESAG	ESAG	BES1	expression site-associated gene 6 (ESAG6) protein	366	4506.20	yes
+gene-Tb427.BES40.4	ESAG	ESAG	BES1	expression site-associated gene 5 (ESAG5,pseudogene)	378	5565.01	yes
+gene-Tb427.BES40.5	ESAG	ESAG	BES1	expression site-associated gene 3 (ESAG3),degenerate	373	4484.50	yes
+gene-Tb427.BES40.6	ESAG	ESAG	BES1	expression site-associated gene 12 (ESAG12) protein	321	299.48	yes
+gene-Tb427.BES40.7	ESAG	ESAG	BES1	expression site-associated gene 4 (ESAG4) protein	367	3026.75	yes
+gene-Tb427.BES40.8	ESAG	ESAG	BES1	hypothetical protein	379	6102.03	yes
+gene-Tb427.BES40.9	ESAG	ESAG	BES1	expression site-associated gene 8 (ESAG8) protein	350	356.24	yes
+gene-Tb427.BES40.10	ESAG	ESAG	BES1	expression site-associated gene 3 (ESAG3) protein	379	8734.37	yes
+gene-Tb427.BES40.11	ESAG	ESAG	BES1	hypothetical protein	343	327.64	yes
+gene-Tb427.BES40.12	ESAG	ESAG	BES1	hypothetical protein	365	1701.74	yes
+gene-Tb427.BES40.13	ESAG	ESAG	BES1	expression site-associated gene 4 (ESAG4) protein	269	149.64	yes
+gene-Tb427.BES40.14	ESAG	ESAG	BES1	expression site-associated gene 8 (ESAG8) protein	331	382.47	yes
+gene-Tb427.BES40.15	ESAG	ESAG	BES1	expression site-associated gene 8 (ESAG8) protein	249	73.24	yes
+gene-Tb427.BES40.16	ESAG	ESAG	BES1	expression site-associated gene 3 (ESAG3) protein	374	6696.50	yes
+gene-Tb427.BES40.17	ESAG	ESAG	BES1	hypothetical protein	335	523.17	yes
+gene-Tb427.BES40.18	ESAG	ESAG	BES1	expression site-associated gene 2 (ESAG2) protein	0	0.60	no
+gene-Tb427.BES40.19	ESAG	ESAG	BES1	expression site-associated gene 11 (ESAG11,pseudogene)	0	0.55	no
+gene-Tb427.BES40.20	ESAG	ESAG	BES1	expression site-associated gene 1 (ESAG1) protein	371	4739.46	yes
+gene-Tb427.BES129.2	ESAG	ESAG	BES2	expression site-associated gene 7 (ESAG7) protein	169	115.59	yes
+gene-Tb427.BES129.3	ESAG	ESAG	BES2	expression site-associated gene 7 (ESAG7) protein	144	1028.62	yes
+gene-Tb427.BES129.4	ESAG	ESAG	BES2	expression site-associated gene 6 (ESAG6) protein	324	1398.43	yes
+gene-Tb427.BES129.5	ESAG	ESAG	BES2	expression site-associated gene 5 (ESAG5) protein	131	215.84	yes
+gene-Tb427.BES129.6	ESAG	ESAG	BES2	expression site-associated gene 3 (ESAG3),degenerate	203	2142.98	yes
+gene-Tb427.BES129.7	ESAG	ESAG	BES2	expression site-associated gene 4 (ESAG4) protein	343	1239.93	yes
+gene-Tb427.BES129.8	ESAG	ESAG	BES2	hypothetical protein	213	1376.24	yes
+gene-Tb427.BES129.9	ESAG	ESAG	BES2	expression site-associated gene 8 (ESAG8) protein	72	357.89	yes
+gene-Tb427.BES129.10	ESAG	ESAG	BES2	expression site-associated gene 3 (ESAG3) protein	80	447.49	yes
+gene-Tb427.BES129.11	ESAG	ESAG	BES2	expression site-associated gene 2 (ESAG2) protein	206	4648.37	yes
+gene-Tb427.BES129.12	ESAG	ESAG	BES2	expression site-associated gene 11 (ESAG11),fragment	379	2104.75	yes
+gene-Tb427.BES129.13	ESAG	ESAG	BES2	expression site-associated gene 1 (ESAG1) protein	304	1933.78	yes
+gene-Tb427.BES15.1	ESAG	ESAG	BES3	expression site-associated gene 10 (ESAG10) protein	166	56.44	yes
+gene-Tb427.BES15.2	ESAG	ESAG	BES3	expression site-associated gene 7 (ESAG7) protein	379	1684.78	yes
+gene-Tb427.BES15.3	ESAG	ESAG	BES3	expression site-associated gene 6 (ESAG6) protein	319	296.27	yes
+gene-Tb427.BES15.4	ESAG	ESAG	BES3	expression site-associated gene 5 (ESAG5) protein	379	455.33	yes
+gene-Tb427.BES15.5	ESAG	ESAG	BES3	expression site-associated gene 3 (ESAG3),fragment	233	246.44	yes
+gene-Tb427.BES15.6	ESAG	ESAG	BES3	expression site-associated gene 4 (ESAG4,pseudogene)	379	483.51	yes
+gene-Tb427.BES15.7	ESAG	ESAG	BES3	expression site-associated gene 8 (ESAG8) protein	238	195.94	yes
+gene-Tb427.BES15.8	ESAG	ESAG	BES3	expression site-associated gene 3 (ESAG3) protein	378	624.89	yes
+gene-Tb427.BES15.9	ESAG	ESAG	BES3	expression site-associated gene 2 (ESAG2) protein	379	532.63	yes
+gene-Tb427.BES15.10	ESAG	ESAG	BES3	expression site-associated gene 11 (ESAG11,pseudogene)	379	309.35	yes
+gene-Tb427.BES15.11	ESAG	ESAG	BES3	expression site-associated gene 1 (ESAG1) protein	379	206.88	yes
+gene-Tb427.BES28.1	ESAG	ESAG	BES4	expression site-associated gene 7 (ESAG7) protein	159	37.01	yes
+gene-Tb427.BES28.2	ESAG	ESAG	BES4	expression site-associated gene 7 (ESAG7) protein	0	0.38	no
+gene-Tb427.BES28.3	ESAG	ESAG	BES4	expression site-associated gene 7 (ESAG7) protein	0	0.42	no
+gene-Tb427.BES28.4	ESAG	ESAG	BES4	expression site-associated gene 6 (ESAG6) protein	227	74.07	yes
+gene-Tb427.BES28.5	ESAG	ESAG	BES4	expression site-associated gene 5 (ESAG5) protein	379	485.84	yes
+gene-Tb427.BES28.6	ESAG	ESAG	BES4	expression site-associated gene 3 (ESAG3),degenerate	289	120.41	yes
+gene-Tb427.BES28.7	ESAG	ESAG	BES4	expression site-associated gene 4 (ESAG4) protein	379	440.67	yes
+gene-Tb427.BES28.8	ESAG	ESAG	BES4	expression site-associated gene 12 (ESAG12) protein	314	50.19	yes
+gene-Tb427.BES28.9	ESAG	ESAG	BES4	expression site-associated gene 8 (ESAG8) protein	279	103.07	yes
+gene-Tb427.BES28.10	ESAG	ESAG	BES4	expression site-associated gene 3 (ESAG3) protein	377	163.64	yes
+gene-Tb427.BES28.11	ESAG	ESAG	BES4	expression site-associated gene 2 (ESAG2) protein	332	412.08	yes
+gene-Tb427.BES28.12	ESAG	ESAG	BES4	expression site-associated gene 11 (ESAG11),degenerate	319	95.32	yes
+gene-Tb427.BES28.13	ESAG	ESAG	BES4	expression site-associated gene 1 (ESAG1) protein	164	349.65	yes
+gene-Tb427.BES98.1	ESAG	ESAG	BES5	expression site-associated gene 7 (ESAG7) protein	270	359.83	yes
+gene-Tb427.BES98.2	ESAG	ESAG	BES5	expression site-associated gene 6 (ESAG6) protein	346	1000.76	yes
+gene-Tb427.BES98.3	ESAG	ESAG	BES5	expression site-associated gene 5 (ESAG5) protein	376	2150.72	yes
+gene-Tb427.BES98.4	ESAG	ESAG	BES5	expression site-associated gene 3 (ESAG3),degenerate	288	663.83	yes
+gene-Tb427.BES98.5	ESAG	ESAG	BES5	expression site-associated gene 4 (ESAG4) protein	366	268.91	yes
+gene-Tb427.BES98.6	ESAG	ESAG	BES5	expression site-associated gene 12 (ESAG12) protein	0	0.91	no
+gene-Tb427.BES98.7	ESAG	ESAG	BES5	expression site-associated gene 8 (ESAG8) protein	91	32.94	yes
+gene-Tb427.BES98.8	ESAG	ESAG	BES5	expression site-associated gene 3 (ESAG3,pseudogene)	119	349.00	yes
+gene-Tb427.BES98.9	ESAG	ESAG	BES5	expression site-associated gene 2 (ESAG2) protein	131	130.42	yes
+gene-Tb427.BES98.10	ESAG	ESAG	BES5	expression site-associated gene 11 (ESAG11,pseudogene)	284	21.26	yes
+gene-Tb427.BES98.11	ESAG	ESAG	BES5	expression site-associated gene 1 (ESAG1) protein	57	33.35	yes
+gene-Tb427.BES65.1	ESAG	ESAG	BES7	expression site-associated gene 6 (ESAG6) protein	337	1021.42	yes
+gene-Tb427.BES65.2	ESAG	ESAG	BES7	expression site-associated gene 6 (ESAG6) protein	320	1181.26	yes
+gene-Tb427.BES65.3	ESAG	ESAG	BES7	expression site-associated gene 5 (ESAG5) protein	379	739.37	yes
+gene-Tb427.BES65.4	ESAG	ESAG	BES7	expression site-associated gene 3 (ESAG3),degenerate	161	966.46	yes
+gene-Tb427.BES65.5	ESAG	ESAG	BES7	expression site-associated gene 4 (ESAG4) protein	375	961.81	yes
+gene-Tb427.BES65.6	ESAG	ESAG	BES7	expression site-associated gene 12 (ESAG12)	1	1.25	no
+gene-Tb427.BES65.7	ESAG	ESAG	BES7	expression site-associated gene 8 (ESAG8) protein	39	5.19	yes
+gene-Tb427.BES65.8	ESAG	ESAG	BES7	expression site-associated gene 3 (ESAG3)	269	1169.48	yes
+gene-Tb427.BES65.9	ESAG	ESAG	BES7	expression site-associated gene 2 (ESAG2) protein	33	4.61	yes
+gene-Tb427.BES65.10	ESAG	ESAG	BES7	expression site-associated gene 11 (ESAG11,pseudogene)	53	13.41	yes
+gene-Tb427.BES65.11	ESAG	ESAG	BES7	expression site-associated gene 1 (ESAG1) protein	28	8.27	yes
+gene-Tb427.BES65.12	ESAG	ESAG	BES7	expression site-associated gene 3 (ESAG3),degenerate	105	1890.35	yes
+gene-Tb427.BES64.1	ESAG	ESAG	BES8	expression site-associated gene 7 (ESAG7) protein	372	217.05	yes
+gene-Tb427.BES134.1	ESAG	ESAG	BES10	expression site-associated gene 10 (ESAG10) protein	379	168.20	yes
+gene-Tb427.BES134.2	ESAG	ESAG	BES10	expression site-associated gene 7 (ESAG7) protein	333	507.63	yes
+gene-Tb427.BES134.3	ESAG	ESAG	BES10	expression site-associated gene 6 (ESAG6) protein	223	119.76	yes
+gene-Tb427.BES134.4	ESAG	ESAG	BES10	expression site-associated gene 5 (ESAG5) protein	379	184.12	yes
+gene-Tb427.BES134.5	ESAG	ESAG	BES10	expression site-associated gene 3 (ESAG3),fragment	142	107.30	yes
+gene-Tb427.BES122.1	ESAG	ESAG	BES11	expression site-associated gene 7 (ESAG7) protein	348	539.64	yes
+gene-Tb427.BES122.2	ESAG	ESAG	BES11	expression site-associated gene 6 (ESAG6) protein	290	324.73	yes
+gene-Tb427.BES122.3	ESAG	ESAG	BES11	expression site-associated gene 5 (ESAG5,pseudogene)	379	153.80	yes
+gene-Tb427.BES122.4	ESAG	ESAG	BES11	expression site-associated gene 3 (ESAG3,pseudogene)	124	312.97	yes
+gene-Tb427.BES122.5	ESAG	ESAG	BES11	expression site-associated gene 4 (ESAG4) protein	378	139.46	yes
+gene-Tb427.BES122.6	ESAG	ESAG	BES11	expression site-associated gene 8 (ESAG8) protein	261	178.59	yes
+gene-Tb427.BES122.7	ESAG	ESAG	BES11	expression site-associated gene 3 (ESAG3) protein	227	272.57	yes
+gene-Tb427.BES122.8	ESAG	ESAG	BES11	expression site-associated gene 4 (ESAG4) protein	372	119.10	yes
+gene-Tb427.BES122.10	ESAG	ESAG	BES11	expression site-associated gene 9 (ESAG9) protein	379	56.55	yes
+gene-Tb427.BES29.1	ESAG	ESAG	BES12	expression site-associated gene 10 (ESAG10) protein	185	61.79	yes
+gene-Tb427.BES29.2	ESAG	ESAG	BES12	expression site-associated gene 6 (ESAG6) protein	370	1097.25	yes
+gene-Tb427.BES29.3	ESAG	ESAG	BES12	expression site-associated gene 7 (ESAG7) protein	360	881.11	yes
+gene-Tb427.BES29.4	ESAG	ESAG	BES12	expression site-associated gene 5 (ESAG5) protein	379	329.39	yes
+gene-Tb427.BES29.5	ESAG	ESAG	BES12	expression site-associated gene 3 (ESAG3),fragment	356	354.70	yes
+gene-Tb427.BES29.6	ESAG	ESAG	BES12	expression site-associated gene 2 (ESAG2) protein	254	1933.38	yes
+gene-Tb427.BES29.7	ESAG	ESAG	BES12	expression site-associated gene 11 (ESAG11,pseudogene)	274	98.64	yes
+gene-Tb427.BES29.8	ESAG	ESAG	BES12	expression site-associated gene 1 (ESAG1) protein	216	240.64	yes
+gene-Tb427.BES56.1	ESAG	ESAG	BES13	expression site-associated gene 10 (ESAG10) protein	171	78.77	yes
+gene-Tb427.BES56.2	ESAG	ESAG	BES13	expression site-associated gene 6 (ESAG6) protein	352	742.94	yes
+gene-Tb427.BES56.3	ESAG	ESAG	BES13	expression site-associated gene 7 (ESAG7) protein	335	703.01	yes
+gene-Tb427.BES56.4	ESAG	ESAG	BES13	expression site-associated gene 5 (ESAG5) protein	379	280.91	yes
+gene-Tb427.BES56.5	ESAG	ESAG	BES13	expression site-associated gene 3 (ESAG3,pseudogene)	340	385.68	yes
+gene-Tb427.BES56.6	ESAG	ESAG	BES13	expression site-associated gene 4 (ESAG4) protein	53	20.20	yes
+gene-Tb427.BES56.7	ESAG	ESAG	BES13	expression site-associated gene 8 (ESAG8) protein	261	74.51	yes
+gene-Tb427.BES56.8	ESAG	ESAG	BES13	expression site-associated gene 8 (ESAG8) protein	276	102.49	yes
+gene-Tb427.BES56.9	ESAG	ESAG	BES13	expression site-associated gene 3 (ESAG3,pseudogene)	284	288.53	yes
+gene-Tb427.BES56.10	ESAG	ESAG	BES13	expression site-associated gene 2 (ESAG2) protein	0	0.16	no
+gene-Tb427.BES56.11	ESAG	ESAG	BES13	expression site-associated gene 11 (ESAG11,pseudogene)	0	0.03	no
+gene-Tb427.BES56.12	ESAG	ESAG	BES13	expression site-associated gene 1 (ESAG1) protein	72	120.97	yes
+gene-Tb427.BES10.1	ESAG	ESAG	BES14	expression site-associated gene 7 (ESAG7) protein	348	824.88	yes
+gene-Tb427.BES10.2	ESAG	ESAG	BES14	expression site-associated gene 6 (ESAG6) protein	325	365.49	yes
+gene-Tb427.BES10.3	ESAG	ESAG	BES14	expression site-associated gene 5 (ESAG5) protein	351	123.88	yes
+gene-Tb427.BES10.4	ESAG	ESAG	BES14	expression site-associated gene 3 (ESAG3,pseudogene)	357	239.88	yes
+gene-Tb427.BES10.5	ESAG	ESAG	BES14	expression site-associated gene 2 (ESAG2) protein	233	392.97	yes
+gene-Tb427.BES10.6	ESAG	ESAG	BES14	expression site-associated gene 11 (ESAG11,pseudogene)	379	128.94	yes
+gene-Tb427.BES10.7	ESAG	ESAG	BES14	expression site-associated gene 1 (ESAG1) protein	165	229.33	yes
+gene-Tb427.BES126.1	ESAG	ESAG	BES15	expression site-associated gene 10 (ESAG10) protein	257	138.33	yes
+gene-Tb427.BES126.2	ESAG	ESAG	BES15	expression site-associated gene 7 (ESAG7) protein	379	3885.95	yes
+gene-Tb427.BES126.3	ESAG	ESAG	BES15	expression site-associated gene 6 (ESAG6) protein	360	3094.72	yes
+gene-Tb427.BES126.4	ESAG	ESAG	BES15	expression site-associated gene 5 (ESAG5) protein	379	589.26	yes
+gene-Tb427.BES126.5	ESAG	ESAG	BES15	expression site-associated gene 3 (ESAG3,pseudogene)	262	526.51	yes
+gene-Tb427.BES126.6	ESAG	ESAG	BES15	expression site-associated gene 4 (ESAG4) protein	379	787.45	yes
+gene-Tb427.BES126.7	ESAG	ESAG	BES15	expression site-associated gene 8 (ESAG8) protein	121	152.91	yes
+gene-Tb427.BES126.8	ESAG	ESAG	BES15	expression site-associated gene 8 (ESAG8) protein	142	155.23	yes
+gene-Tb427.BES126.9	ESAG	ESAG	BES15	expression site-associated gene 3 (ESAG3) protein	146	631.39	yes
+gene-Tb427.BES126.10	ESAG	ESAG	BES15	expression site-associated gene 2 (ESAG2) protein	327	1014.33	yes
+gene-Tb427.BES126.11	ESAG	ESAG	BES15	expression site-associated gene 11 (ESAG11,pseudogene)	379	353.37	yes
+gene-Tb427.BES126.12	ESAG	ESAG	BES15	expression site-associated gene 1 (ESAG1) protein	164	732.65	yes
+gene-Tb427.BES126.14	ESAG	ESAG	BES15	expression site-associated gene 3 (ESAG3,pseudogene)	101	41.12	yes
+gene-Tb427.BES51.1	ESAG	ESAG	BES17	expression site-associated gene 10 (ESAG10) protein	146	53.75	yes
+gene-Tb427.BES51.2	ESAG	ESAG	BES17	expression site-associated gene 7 (ESAG7) protein	370	1689.13	yes
+gene-Tb427.BES51.3	ESAG	ESAG	BES17	expression site-associated gene 6 (ESAG6) protein	327	518.70	yes
+gene-Tb427.BES51.4	ESAG	ESAG	BES17	expression site-associated gene 5 (ESAG5) protein	355	313.05	yes
+gene-Tb427.BES51.5	ESAG	ESAG	BES17	expression site-associated gene 3 (ESAG3,pseudogene)	350	366.65	yes
+gene-Tb427.BES51.6	ESAG	ESAG	BES17	expression site-associated gene 4 (ESAG4,pseudogene)	379	301.69	yes
+gene-Tb427.BES51.7	ESAG	ESAG	BES17	expression site-associated gene 8 (ESAG8) protein	307	241.39	yes
+gene-Tb427.BES51.8	ESAG	ESAG	BES17	expression site-associated gene 3 (ESAG3,pseudogene)	321	410.37	yes
+gene-Tb427.BES51.9	ESAG	ESAG	BES17	expression site-associated gene 2 (ESAG2) protein	379	431.45	yes
+gene-Tb427.BES51.10	ESAG	ESAG	BES17	expression site-associated gene 11 (ESAG11,pseudogene)	331	251.05	yes
+gene-Tb427.BES51.11	ESAG	ESAG	BES17	expression site-associated gene 1 (ESAG1) protein	379	288.67	yes

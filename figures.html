@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="build_site.py of the VSG meta-analysis">
+<title>Figures of the VSG meta-analysis</title>
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --fg: #1b1f24; --muted: #5a636e; --line: #d8dde3; --soft: #f4f6f8; --link: #0a58a6;
+  --control: #2f6fb3; --treatment: #b05a22; --mark-fg: #6b4200; --mark-bg: #fdf1d0; }
+@media (prefers-color-scheme: dark) { :root { --bg: #15181c; --fg: #e3e6ea; --muted: #9ba4ae; --line: #2e343c; --soft: #1c2127; --link: #7db8f4;
+  --control: #6ea8e2; --treatment: #e19c6c; --mark-fg: #f1cd7c; --mark-bg: #3a2f12; } }
+* { box-sizing: border-box; }
+body { margin: 0 auto; padding: 1.2rem 1rem 3rem; max-width: 76rem; background: var(--bg); color: var(--fg);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+h1 { font-size: 1.5rem; margin: 0 0 .3rem; }
+a { color: var(--link); }
+code { font: inherit; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .93em; }
+nav.site { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; align-items: baseline; margin: 0 0 1rem; padding: 0 0 .5rem; border-bottom: 1px solid var(--line); }
+nav.site strong { margin-right: .4rem; }
+nav.site a[aria-current="page"] { color: var(--fg); font-weight: 600; text-decoration: none; }
+nav.site a.earlier { margin-left: auto; }
+.version { max-width: 60rem; margin: 0 0 .6rem; padding: .3rem .6rem; background: var(--mark-bg); color: var(--mark-fg); border-radius: 4px; }
+.lead { max-width: 60rem; margin: 0 0 .5rem; }
+.words { margin: 0 0 .3rem; color: var(--muted); font-size: .93em; max-width: 60rem; }
+.words + .tools { margin-top: .7rem; }
+.words code { color: var(--fg); }
+.tools { display: none; gap: .6rem; align-items: center; flex-wrap: wrap; margin: 0 0 .5rem; }
+.js .tools { display: flex; }
+.tools input, .tools select { font: inherit; padding: .25rem .45rem; max-width: 100%; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
+.tools input { width: 17rem; }
+.tools button { font: inherit; padding: .2rem .6rem; color: var(--fg); background: var(--soft); border: 1px solid var(--line); border-radius: 4px; cursor: pointer; }
+.tools output { color: var(--muted); }
+table { border-collapse: collapse; width: 100%; }
+#factors > thead th { text-align: left; vertical-align: bottom; font-weight: 600; padding: .3rem .5rem; border-bottom: 2px solid var(--line); white-space: nowrap; }
+#factors > thead th.group { border-bottom: 0; padding-bottom: 0; }
+#factors > thead button { font: inherit; font-weight: 600; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+#factors > thead th[aria-sort="ascending"] button::after { content: " \25B2"; font-size: .7em; }
+#factors > thead th[aria-sort="descending"] button::after { content: " \25BC"; font-size: .7em; }
+tr.main > * { padding: .22rem .5rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: baseline; font-weight: 400; }
+tr.main .number, #factors > thead th.number { text-align: right; }
+tr.main a { white-space: nowrap; }
+tr.main button { font: inherit; font-weight: 600; color: var(--link); background: none; border: 0; padding: 0 0 0 1.1em; text-indent: -1.1em; cursor: pointer; text-align: left; }
+tr.main button::before { content: "\25B8"; display: inline-block; width: 1.1em; text-indent: 0; color: var(--muted); }
+tr.main button[aria-expanded="true"]::before { content: "\25BE"; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.none { color: var(--muted); }
+.mark { display: inline-block; font-size: .82em; line-height: 1.3; padding: 0 .4em; border-radius: 3px; color: var(--mark-fg); background: var(--mark-bg); white-space: nowrap; }
+.js tbody.factor:not(.open) > tr.panel { display: none; }
+tbody.open > tr.main > * { border-bottom-color: transparent; background: var(--soft); }
+tr.panel > td { padding: .5rem .8rem 1rem 1.6rem; background: var(--soft); border-bottom: 1px solid var(--line); }
+tr.panel p { margin: 0 0 .35rem; max-width: 62rem; }
+tr.panel .source { color: var(--muted); }
+.sides { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: .7rem 0 .4rem; align-items: start; }
+.side { min-width: 0; overflow-x: auto; background: var(--bg); border: 1px solid var(--line); border-top: 3px solid var(--control); border-radius: 4px; padding: .4rem .6rem .5rem; }
+.side.treatment { border-top-color: var(--treatment); }
+.side h3 { margin: 0 0 .3rem; font-size: 1rem; }
+.side h3 span { font-weight: 400; color: var(--muted); }
+.side p.every { margin: 0 0 .35rem; font-size: .93em; }
+.runs th, .runs td { text-align: left; vertical-align: top; padding: .15rem .6rem .15rem 0; border-top: 1px solid var(--line); font-size: .93em; }
+.runs thead th { border-top: 0; font-weight: 600; color: var(--muted); white-space: nowrap; }
+.runs td:first-child { white-space: nowrap; }
+.runs td.ours { white-space: nowrap; padding-right: 0; }
+p.labels { color: var(--muted); font-size: .93em; }
+p.labels var { font-style: normal; border: 1px solid var(--line); border-radius: 3px; padding: 0 .25em; }
+footer { margin-top: 1.2rem; color: var(--muted); font-size: .93em; max-width: 60rem; }
+h2 { font-size: 1.2rem; margin: 1.6rem 0 .3rem; }
+figure { margin: .6rem 0 .4rem; }
+figure img { display: block; width: 100%; height: auto; background: #ffffff; border: 1px solid var(--line); border-radius: 4px; }
+.legend p, .legend ul { max-width: 60rem; margin: 0 0 .5rem; }
+.legend ul { padding-left: 1.3rem; }
+table.plain { width: auto; max-width: 100%; margin: .3rem 0 .8rem; }
+table.plain th, table.plain td { text-align: left; vertical-align: top; padding: .22rem .9rem .22rem 0; border-bottom: 1px solid var(--line); }
+table.plain thead th { font-weight: 600; border-bottom: 2px solid var(--line); vertical-align: bottom; }
+table.plain .number { text-align: right; }
+.wide { overflow-x: auto; }
+#genes { width: 100%; font-size: .93em; }
+#genes td:nth-child(4) { max-width: 22rem; }
+#genes td:nth-child(5) { min-width: 15rem; max-width: 24rem; }
+#genes thead button { font: inherit; font-weight: 600; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+#genes thead th[aria-sort="ascending"] button::after { content: " \25B2"; font-size: .7em; }
+#genes thead th[aria-sort="descending"] button::after { content: " \25BC"; font-size: .7em; }
+#genes td.id { white-space: nowrap; }
+#genes .why { display: block; color: var(--muted); font-size: .93em; }
+@media (max-width: 60rem) { .sides { grid-template-columns: 1fr; } }
+@media (max-width: 44rem) {
+  body { padding: .8rem .5rem 2rem; font-size: 13px; }
+  [data-col="publication"], [data-col="control"], [data-col="comparison"], [data-col="control_samples"], [data-col="treatment_samples"], #factors > thead th.group { display: none; }
+  tr.main > *, #factors > thead th { padding-left: .25rem; padding-right: .25rem; }
+  tr.panel > td { padding: .5rem .4rem .8rem; }
+  .runs td.ours, .runs thead th, .mark { white-space: normal; }
+  .tools input { width: 100%; }
+  nav.site a.earlier { margin-left: 0; }
+}
+@media print { .tools, nav.site { display: none !important; } .js tbody.factor:not(.open) > tr.panel { display: table-row; } }
+</style>
+<script>document.documentElement.className = "js";</script>
+</head>
+<body>
+<nav class="site" aria-label="Pages"><strong>VSG meta-analysis</strong> <a href="index.html">Experiment table</a> <a href="all_comparisons.html">All comparisons</a> <a href="figures.html" aria-current="page">Figures</a> <a href="genes.html">Genes</a> <a class="earlier" href="earlier_version.html">Earlier version (2025)</a></nav>
+<h1>Figures</h1>
+<p class="version">Counts of analysis version 2 (reference of 2025). The counts on the reference tb927_plus_427_v1.0 are being made and will replace these.</p>
+<p class="lead">Two figures show the result of the analysis. The first gives each factor one row and each class of genes one column.
+The second gives the same rows gene by gene. The <a href="index.html">experiment table</a> holds the comparison behind each row, and the page
+<a href="genes.html">Genes</a> lists the genes of both figures.</p>
+
+<h2 id="by-class">Figure by class. 56 factors, grouped by the change of 8 classes of genes</h2>
+<figure><a href="figures/figure.png"><img src="figures/figure.png" alt="56 factors, grouped by the change of 8 classes of genes" width="3080" height="3769"></a></figure>
+<p class="words">Full size: <a href="figures/figure.png">PNG</a>, <a href="figures/figure.svg">SVG</a>. The SVG file names the font DejaVu Sans and does not hold the letters. A viewer without that font draws the texts in another font.</p>
+<div class="legend">
+<p>Each row is one factor: its place in the tree, its group and its 8 values. The figure computes no value.</p>
+<p><b>Cells.</b> A cell is the median log2 change of the genes of a class, treatment over control, from unique reads.
+The change of a gene is the mean of log2(CPM + 0.5) over the treatment samples, minus the same mean over the control samples.
+The value of a class is the median over all its genes, with or without reads. So the value of a class is 0 when most of its
+genes have no read, even when the others rise. Blue is a fall, red is a rise and grey is no change. A change beyond 6 takes the colour of 6,
+and the number in the cell is not cut. 9 of the 448 cells are beyond 6.</p>
+<p><b>Classes.</b> The classes are active VSG, ESAGs of the active site, ESAGs of the other sites, silent expression-site VSGs, metacyclic VSGs, minichromosomal VSGs, array VSGs and procyclins. The active VSG and the active expression site are those of the control of each
+comparison, so the classes with "active", "silent" and "other" in their name hold other genes in a comparison with another active VSG or site.</p>
+<p><b>Small circle.</b> A small circle marks a cell where fewer than half of the genes of the class reach a mean of 1 CPM in the control or
+in the treatment. 104 of the 448 cells carry it. A value near 0 in such a cell says that the class is not measurable in this comparison.</p>
+<p><b>Tree and groups.</b> The distance between two factors is the Euclidean distance between their 8 values, and no class is scaled.
+Ward linkage builds the tree. The tree is cut into 8 groups, A to H. The number of groups is a choice of the project,
+not of a score. The groups depend on single rows and on the number of groups. A conclusion should rest on a branch and its height, not on a letter.</p>
+<p><b>Marks after the name of a factor.</b></p>
+<ul><li>† nanopore reads: a gene can count as detected on one or two reads: PIP5Pase D360A/N362A (mutant).</li><li>‡ the active expression site is not established: RBP10 and SET27.</li><li>§ the experiment table holds an open point on the runs: PIP5Pase, VEX1 (overexpression), SNF2PH and ESB1.</li></ul>
+<p><b>Samples.</b> The column gives the number of control samples and of treatment samples.</p>
+<p><b>What the paper claims.</b> The last column is a short form of the claim of the publication, which the experiment table gives in full.
+It is not a result of this analysis. The label of a control factor starts with "control · the paper reports".</p>
+<p><b>Lines above each group.</b> The first line describes the values of the group. The line in italics is an interpretation for discussion, not a finding.
+The table repeats both lines.</p>
+<table class="plain" id="groups">
+<thead><tr><th scope="col">Group</th><th scope="col" class="number">Factors</th><th scope="col">Which</th><th scope="col">Description of the values (log2)</th><th scope="col">Interpretation, for discussion</th></tr></thead>
+<tbody>
+<tr><th scope="row">A</th><td class="number">7</td><td>PIP5Pase D360A/N362A (mutant), RAP1 2SD (mutant), RAP1 5A (mutant), PIP5Pase, RAP1 dMyb (mutant), PP1-1 and RAP1</td><td>Silent expression-site VSGs, metacyclic VSGs and array VSGs rise by 2.5 or more.</td><td><i>Telomeric silencing is lost, down to the arrays.</i></td></tr>
+<tr><th scope="row">B</th><td class="number">2</td><td>VEX1 + VEX2 and VEX2</td><td>Silent expression-site VSGs, metacyclic VSGs and the ESAGs of the other sites rise by 4.5 or more. The ESAGs of the active site and procyclins rise by 1.5 or more.</td><td><i>Exclusion is lost: every silent site opens along its length.</i></td></tr>
+<tr><th scope="row">C</th><td class="number">2</td><td>BDF3 and VEX1 (overexpression)</td><td>Procyclins rise by 4.1 or more. Silent expression-site VSGs rise by 1.8 or more, metacyclic VSGs by 2.9 or more, ESAGs of both kinds of site by 1.7 or more.</td><td><i>Pol I genes rise broadly: silent sites, procyclins most, and the active site too.</i></td></tr>
+<tr><th scope="row">D</th><td class="number">5</td><td>H3.V + H4.V, H3.V + H4.V + base J, CAF-1b, ATR and MCM-BP</td><td>Silent expression-site VSGs rise by 3.0 or more, metacyclic VSGs by 4.1 or more, procyclins by 1.7 or more. The ESAGs of the active site fall by 0.4 or more.</td><td><i>Silencing of Pol I genes is lost broadly, procyclins included; the active site falls.</i></td></tr>
+<tr><th scope="row">E</th><td class="number">3</td><td>ESB2, ESAP1 and ESB3</td><td>The ESAGs of the active site rise by 2.3 or more, those of the other sites by 0.6 or more. No class of VSGs changes by 1 or more.</td><td><i>Silencing holds. ESB2, ESB3 and ESAP1 limit the RNA of the active-site ESAGs.</i></td></tr>
+<tr><th scope="row">F</th><td class="number">15</td><td>BMH-21 (drug), CX-5461 (drug), DFO (medium), transferrin receptor, ESB2 (overexpression), TbFOP, CMT1, RNase H1, H4.V + base J, RBP10, base J, CFB2, H4.V, ESB2 nuclease mutant (overexpression) and IPMK</td><td>No class of VSGs rises by 0.6 or more. BMH-21 and CX-5461 lower ESAGs of the active site by more than 2, the others by less than 0.8.</td><td><i>Silencing holds. Both drugs slow Pol I at the active site.</i></td></tr>
+<tr><th scope="row">G</th><td class="number">18</td><td>VSG-2 (MCP tethering), PP1-7, BDF2, H3.V, SNF2PH, ZC3H40, TbFOP (overexpression), histone H1, SET27, ESB1 (overexpression), ESBX (overexpression), H3.V + base J, VEX1, RBP33, PNUTS, SAP, DRBD3 and RNase H2A</td><td>Metacyclic VSGs rise by 0.9 to 4.0 and silent expression-site VSGs by 0.4 to 2.6. The ESAGs of the active site change by less than 1.2.</td><td><i>Silencing leaks, from weakly to moderately, while the active site holds.</i></td></tr>
+<tr><th scope="row">H</th><td class="number">4</td><td>ESB1, ESBX, I-BET151 (drug) and VSG-2 (RNAi)</td><td>The active VSG falls by 2.5 or more. Metacyclic VSGs rise by 1.1 or more, procyclins by 1.2 or more. Silent expression-site VSGs stay below 1.3. ESB1 control overexpresses ESB1.</td><td><i>The active VSG is lost, with or without its site; none replaces it.</i></td></tr>
+</tbody>
+</table>
+<p class="words">The values of the figure as a table: <a href="tables/figure_rows.tsv">figure_rows.tsv</a>.</p>
+</div>
+
+<h2 id="by-gene">Figure by gene. The same 56 factors, gene by gene: 338 genes</h2>
+<figure><a href="figures/figure_by_gene.png"><img src="figures/figure_by_gene.png" alt="The same 56 factors, gene by gene: 338 genes" width="3498" height="3361"></a></figure>
+<p class="words">Full size: <a href="figures/figure_by_gene.png">PNG</a>, <a href="figures/figure_by_gene.svg">SVG</a>. The SVG file names the font DejaVu Sans and does not hold the letters. A viewer without that font draws the texts in another font.</p>
+<div class="legend">
+<p>The rows, the tree, the groups and the marks are those of the figure by class. In place of the classes the figure has one column for each gene.</p>
+<p><b>Cells.</b> A cell is the log2 change of one gene, treatment over control, from unique reads. The colours are those of the figure by class.
+No number is written.</p>
+<p><b>Columns.</b> A block of columns is a place in the genome, not a class of the figure by class. The classes "active" and "silent" depend on the
+comparison, so they cannot be columns. In the block of an expression site the ESAGs stand in the order of the site, and the VSG of the site comes last.
+In the blocks metacyclic VSGs, minichromosomal VSGs, array VSGs and procyclins the gene detected in most factors comes first. The blocks, with their number of genes:</p>
+<table class="plain" id="blocks">
+<thead><tr><th scope="col">Block</th><th scope="col" class="number">Genes</th></tr></thead>
+<tbody>
+<tr><td>BES1</td><td class="number">18</td></tr>
+<tr><td>BES2</td><td class="number">13</td></tr>
+<tr><td>BES3</td><td class="number">12</td></tr>
+<tr><td>BES4</td><td class="number">12</td></tr>
+<tr><td>BES5</td><td class="number">11</td></tr>
+<tr><td>BES7</td><td class="number">12</td></tr>
+<tr><td>BES8</td><td class="number">2</td></tr>
+<tr><td>BES10</td><td class="number">6</td></tr>
+<tr><td>BES11</td><td class="number">10</td></tr>
+<tr><td>BES12</td><td class="number">9</td></tr>
+<tr><td>BES13</td><td class="number">10</td></tr>
+<tr><td>BES14</td><td class="number">8</td></tr>
+<tr><td>BES15</td><td class="number">14</td></tr>
+<tr><td>BES17</td><td class="number">12</td></tr>
+<tr><td>expression-site VSGs without a site</td><td class="number">2</td></tr>
+<tr><td>metacyclic VSGs</td><td class="number">5</td></tr>
+<tr><td>minichromosomal VSGs</td><td class="number">6</td></tr>
+<tr><td>array VSGs</td><td class="number">170</td></tr>
+<tr><td>procyclins</td><td class="number">6</td></tr>
+</tbody>
+</table>
+<p><b>Box.</b> A box marks the active site of each row: the ESAGs of the active expression site of the comparison, and its active VSG.
+51 of the 56 factors have the box on BES1 with VSG-2. The others:</p>
+<ul><li>PIP5Pase: VSG-2 and VSG-11, BES1 and BES15.</li><li>RBP10: VSG-9, BES1 (active site not established).</li><li>histone H1: VSG-9, BES2.</li><li>SET27: VSG-1, BES15 (active site not established).</li><li>I-BET151 (drug): VSG-3, BES7.</li></ul>
+<p><b>White.</b> A gene that is not detected in a comparison has a white cell. Detected means a mean of 1 CPM or more in the control or in the treatment.
+9,745 of the 18,873 cells are white. The change of such a gene still enters the value of its class in the figure by class.
+The column of VSG-1 has a cell only in the row of SET27, because no class holds the gene in the other rows. So 55 more places of the figure are white.</p>
+<p class="words">The genes of the columns, with their classes: <a href="genes.html">Genes</a>.</p>
+</div>
+
+</body>
+</html>

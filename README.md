@@ -1,3 +1,20 @@
+<!-- written by build_site.py: start -->
+## Pages of the current analysis
+
+The script `build_site.py` of the analysis project writes these files. Do not edit them by hand. Run the script again.
+
+- `index.html`: the experiment table, with one comparison for each factor
+- `all_comparisons.html`: every comparison of the same factors
+- `figures.html`: the figure by class and the figure by gene, with their legends
+- `genes.html`: the genes that the figures use
+- `target_pictures/`, `figures/`, `tables/`: the pictures, the figures and the tables that the pages link to
+
+Counts of analysis version 2 (reference of 2025). The counts on the reference tb927_plus_427_v1.0 are being made and will replace these.
+
+The pages of the earlier version (2025) are `earlier_version.html`, `dashboard.html` and `scatter_plots/`, with their files in `css/`, `js/` and `data/`.
+The rest of this file describes that earlier version.
+<!-- written by build_site.py: end -->
+
 ## VSGs Web Server
 
 This repository contains the visualization layer for a meta-analysis of RNA-seq datasets examining **variant surface glycoprotein (VSG) deregulation** in *Trypanosoma brucei*.
