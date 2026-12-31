@@ -106,7 +106,7 @@ The second gives the same rows gene by gene. The <a href="index.html">experiment
 <a href="genes.html">Genes</a> lists the genes of both figures.</p>
 
 <h2 id="by-class">Figure by class. 56 factors, grouped by the change of 8 classes of genes</h2>
-<figure><a href="figures/figure.png"><img src="figures/figure.png" alt="56 factors, grouped by the change of 8 classes of genes" width="3196" height="4139"></a></figure>
+<figure><a href="figures/figure.png"><img src="figures/figure.png" alt="56 factors, grouped by the change of 8 classes of genes" width="3196" height="4275"></a></figure>
 <p class="words">Full size: <a href="figures/figure.png">PNG</a>, <a href="figures/figure.svg">SVG</a>. The SVG file names the font DejaVu Sans and does not hold the letters. A viewer without that font draws the texts in another font.</p>
 <div class="legend">
 <p>Each row is one factor: its place in the tree, its group and its 8 values. The figure computes no value.</p>
@@ -120,33 +120,35 @@ comparison, so the classes with "active", "silent" and "other" in their name hol
 <p><b>Small circle.</b> A small circle marks a cell where fewer than half of the genes of the class reach a mean of 1 CPM in the control or
 in the treatment. 133 of the 448 cells carry it. A value near 0 in such a cell says that the class is not measurable in this comparison.</p>
 <p><b>Tree and groups.</b> The distance between two factors is the Euclidean distance between their 8 values, and no class is scaled.
-Ward linkage builds the tree. The tree is cut into 8 groups, A to H. The number of groups is a choice of the project,
+Ward linkage builds the tree. The tree is cut into 9 groups, A to H. The number of groups is a choice of the project,
 not of a score. The groups depend on single rows and on the number of groups. A conclusion should rest on a branch and its height, not on a letter.</p>
 <p><b>Marks after the name of a factor.</b></p>
-<ul><li>† nanopore reads: a gene can count as detected on one or two reads: PIP5Pase D360A/N362A (mutant).</li><li>‡ the active expression site is not established: SET27 and RBP10.</li><li>§ the experiment table holds an open point on the runs: VEX1 (overexpression), PIP5Pase, ESB1 and SNF2PH.</li></ul>
+<ul><li>† nanopore reads: a gene can count as detected on one or two reads: PIP5Pase D360A/N362A (mutant).</li><li>‡ the active expression site is not established: RBP10 and SET27.</li><li>§ the experiment table holds an open point on the runs: PIP5Pase, SNF2PH, ESB1 and VEX1 (overexpression).</li></ul>
 <p><b>Samples.</b> The column gives the number of control samples and of treatment samples.</p>
 <p><b>What the paper claims.</b> The last column is a short form of the claim of the publication, which the experiment table gives in full.
 It is not a result of this analysis. The label of a control factor starts with "control · the paper reports".</p>
-<p><b>Lines above each group.</b> The first line describes the values of the group. The line in italics is an interpretation for discussion, not a finding.
+<p><b>Lines above each group.</b> The first line describes the values of the group. The line in italics is our best hypothesis, not a finding.
+A group that the figure divides has one row for each part.
 The table repeats both lines.</p>
 <table class="plain" id="groups">
-<thead><tr><th scope="col">Group</th><th scope="col" class="number">Factors</th><th scope="col">Which</th><th scope="col">Description of the values (log2)</th><th scope="col">Interpretation, for discussion</th></tr></thead>
+<thead><tr><th scope="col">Group or part</th><th scope="col" class="number">Factors</th><th scope="col">Which</th><th scope="col">Description of the values (log2)</th><th scope="col">Interpretation: our best hypothesis</th></tr></thead>
 <tbody>
-<tr><th scope="row">A</th><td class="number">5</td><td>BDF3, VEX1 (overexpression), TbFOP (overexpression), histone H1 and SET27</td><td>ESAGs of the other sites and procyclins rise by 1.4 or more, silent expression-site VSGs and metacyclic VSGs by 0.9 or more. Array VSGs stay below 0.4.</td><td><i>Silent sites and procyclins rise together, and the arrays stay silent.</i></td></tr>
-<tr><th scope="row">B</th><td class="number">5</td><td>H3.V + H4.V, H3.V + H4.V + base J, MCM-BP, ATR and CAF-1b</td><td>Silent expression-site VSGs rise by 3.0 or more, metacyclic VSGs by 3.5 or more, procyclins by 2.0 or more. The ESAGs of the active site fall by 0.6 or more.</td><td><i>Pol I genes lose silencing broadly, procyclins included, and the active site falls.</i></td></tr>
-<tr><th scope="row">C</th><td class="number">2</td><td>VEX1 + VEX2 and VEX2</td><td>Silent expression-site VSGs and ESAGs of the other sites rise by 6.7 or more, metacyclic VSGs by 4.8 or more, the ESAGs of the active site by 3.0 or more.</td><td><i>Exclusion is lost: every silent site opens along its length.</i></td></tr>
-<tr><th scope="row">D</th><td class="number">7</td><td>PIP5Pase D360A/N362A (mutant), RAP1 2SD (mutant), RAP1 5A (mutant), PIP5Pase, RAP1 dMyb (mutant), PP1-1 and RAP1</td><td>Silent expression-site VSGs and metacyclic VSGs rise by 3.5 or more, ESAGs of the other sites by 2.4 or more. Only here do array VSGs rise by 1.9 or more.</td><td><i>Telomeric silencing is lost, down to the arrays.</i></td></tr>
+<tr><th scope="row">A</th><td class="number">2</td><td>VEX1 + VEX2 and VEX2</td><td>Silent expression-site VSGs and ESAGs of the other sites rise by 6.7 or more, metacyclic VSGs by 4.8 or more, the ESAGs of the active site by 3.0 or more.</td><td><i>Exclusion is lost: every silent site opens along its length.</i></td></tr>
+<tr><th scope="row">B</th><td class="number">7</td><td>PIP5Pase D360A/N362A (mutant), RAP1 2SD (mutant), RAP1 5A (mutant), PIP5Pase, RAP1 dMyb (mutant), PP1-1 and RAP1</td><td>Silent expression-site VSGs and metacyclic VSGs rise by 3.5 or more, ESAGs of the other sites by 2.4 or more. Only here do array VSGs rise by 1.9 or more.</td><td><i>Telomeric silencing is lost, down to the arrays.</i></td></tr>
+<tr><th scope="row">C</th><td class="number">3</td><td>ESB2, ESAP1 and ESB3</td><td>The ESAGs of the active site rise by 2.9 or more, those of the other sites by 0.3 or more. No class of VSGs changes by 1 or more.</td><td><i>Silencing holds. ESB2, ESB3 and ESAP1 limit the RNA of the active-site ESAGs.</i></td></tr>
+<tr><th scope="row">D1</th><td class="number">13</td><td>DFO (medium), RNase H1, ESB2 (overexpression), TbFOP, CMT1, PP1-7, VSG-2 (MCP tethering), H3.V + base J, BDF2, H3.V, ZC3H40, SNF2PH and transferrin receptor</td><td>The active VSG changes by less than 0.5 in 11 of 13 rows. Metacyclic VSGs rise by 1.0 or more in six.</td><td><i>Some perturbations may weaken silencing while the active VSG remains dominant.</i></td></tr>
+<tr><th scope="row">D2</th><td class="number">9</td><td>BMH-21 (drug), CX-5461 (drug), H4.V + base J, RBP10, base J, CFB2, H4.V, ESB2 nuclease mutant (overexpression) and IPMK</td><td>The active VSG and metacyclic VSGs fall in all nine rows. BMH-21 and CX-5461 lower ESAGs of the active site by more than 2.5.</td><td><i>Reduced Pol I activity may contribute to the two drug responses.</i></td></tr>
 <tr><th scope="row">E</th><td class="number">3</td><td>I-BET151 (drug), ESB1 and ESBX</td><td>The active VSG and ESAGs of the active site fall by 2.5 or more. Metacyclic VSGs rise by 1.1 or more, procyclins by 1.9 or more. ESB1 control overexpresses ESB1.</td><td><i>The active site falls as a whole, and no silent site replaces it.</i></td></tr>
-<tr><th scope="row">F</th><td class="number">16</td><td>VSG-2 (MCP tethering), H3.V + base J, BDF2, H3.V, ZC3H40, SNF2PH, transferrin receptor, VSG-2 (RNAi), RNase H2A, DRBD3, RBP33, ESB1 (overexpression), ESBX (overexpression), PNUTS, SAP and VEX1</td><td>Metacyclic VSGs rise by 0.4 to 4.0, silent expression-site VSGs by up to 2.2. ESAGs of the active site change by less than 0.9. VSG-2 (RNAi) lowers the active VSG.</td><td><i>Silencing leaks, from weakly to moderately, while the active site holds.</i></td></tr>
-<tr><th scope="row">G</th><td class="number">3</td><td>ESB2, ESAP1 and ESB3</td><td>The ESAGs of the active site rise by 2.9 or more, those of the other sites by 0.3 or more. No class of VSGs changes by 1 or more.</td><td><i>Silencing holds. ESB2, ESB3 and ESAP1 limit the RNA of the active-site ESAGs.</i></td></tr>
-<tr><th scope="row">H</th><td class="number">15</td><td>BMH-21 (drug), CX-5461 (drug), PP1-7, CMT1, ESB2 (overexpression), TbFOP, IPMK, ESB2 nuclease mutant (overexpression), DFO (medium), RNase H1, H4.V + base J, RBP10, H4.V, base J and CFB2</td><td>No class of VSGs rises by 1.1 or more. BMH-21 and CX-5461 lower ESAGs of the active site by more than 2.5, the others by less than 0.8.</td><td><i>Silencing holds. Both drugs slow Pol I at the active site.</i></td></tr>
+<tr><th scope="row">F</th><td class="number">9</td><td>VSG-2 (RNAi), RNase H2A, DRBD3, RBP33, ESB1 (overexpression), ESBX (overexpression), PNUTS, SAP and VEX1</td><td>Metacyclic VSGs rise by 2.1 to 4.0. ESAGs of the active site change by at most 0.9. VSG-2 (RNAi) lowers the active VSG. RBP33 alone raises array VSGs above 1.</td><td><i>Metacyclic sites lose silencing, while the active site holds.</i></td></tr>
+<tr><th scope="row">G</th><td class="number">5</td><td>BDF3, VEX1 (overexpression), TbFOP (overexpression), histone H1 and SET27</td><td>ESAGs of the other sites and procyclins rise by 1.4 or more, silent expression-site VSGs and metacyclic VSGs by 0.9 or more. Array VSGs stay at 0.4 or below.</td><td><i>Silent sites and procyclins rise together, and the arrays stay silent.</i></td></tr>
+<tr><th scope="row">H</th><td class="number">5</td><td>H3.V + H4.V, H3.V + H4.V + base J, MCM-BP, ATR and CAF-1b</td><td>Silent expression-site VSGs rise by 3.0 or more, metacyclic VSGs by 3.5 or more, procyclins by 2.0 or more. The ESAGs of the active site fall by 0.6 or more.</td><td><i>Pol I genes lose silencing broadly, procyclins included, and the active site falls.</i></td></tr>
 </tbody>
 </table>
 <p class="words">The values of the figure as a table: <a href="tables/figure_rows.tsv">figure_rows.tsv</a>.</p>
 </div>
 
 <h2 id="by-gene">Figure by gene. The same 56 factors, gene by gene: 281 genes</h2>
-<figure><a href="figures/figure_by_gene.png"><img src="figures/figure_by_gene.png" alt="The same 56 factors, gene by gene: 281 genes" width="3226" height="3931"></a></figure>
+<figure><a href="figures/figure_by_gene.png"><img src="figures/figure_by_gene.png" alt="The same 56 factors, gene by gene: 281 genes" width="3226" height="3951"></a></figure>
 <p class="words">Full size: <a href="figures/figure_by_gene.png">PNG</a>, <a href="figures/figure_by_gene.svg">SVG</a>. The SVG file names the font DejaVu Sans and does not hold the letters. A viewer without that font draws the texts in another font.</p>
 <div class="legend">
 <p>The rows, the tree, the groups and the marks are those of the figure by class. In place of the classes the figure has one column for each gene.</p>
@@ -181,7 +183,7 @@ In the blocks metacyclic VSGs, minichromosomal VSGs, array VSGs and procyclins t
 </table>
 <p><b>Box.</b> A box marks the active site of each row: the ESAGs of the active expression site of the comparison, and its active VSG.
 51 of the 56 factors have the box on BES1 with VSG-2. The others:</p>
-<ul><li>histone H1: VSG-9, BES2.</li><li>SET27: VSG-1, BES15 (active site not established).</li><li>PIP5Pase: VSG-2 and VSG-11, BES1 and BES15.</li><li>I-BET151 (drug): VSG-3, BES7.</li><li>RBP10: VSG-9, BES1 (active site not established).</li></ul>
+<ul><li>PIP5Pase: VSG-2 and VSG-11, BES1 and BES15.</li><li>RBP10: VSG-9, BES1 (active site not established).</li><li>I-BET151 (drug): VSG-3, BES7.</li><li>histone H1: VSG-9, BES2.</li><li>SET27: VSG-1, BES15 (active site not established).</li></ul>
 <p><b>White.</b> A gene that is not detected in a comparison has a white cell. Detected means a mean of 1 CPM or more in the control or in the treatment.
 10,596 of the 15,681 cells are white. The change of such a gene still enters the value of its class in the figure by class.
 The column of VSG-1 has a cell only in the row of SET27, because no class holds the gene in the other rows. So 55 more places of the figure are white.</p>
