@@ -1,57 +1,57 @@
-row	group	part	factor	comparison	marks	control_samples	treatment_samples	claim_label	active VSG	ESAGs of the active site	ESAGs of the other sites	silent expression-site VSGs	metacyclic VSGs	minichromosomal VSGs	array VSGs	procyclins	fewer_than_half_detected
-1	A		PIP5Pase D360A/N362A (mutant)	PIP5Pase_2_D360A_N362A	†	3	3	all silent expression-site VSGs rise	-1.8222	-0.9756	2.4172	3.5981	3.9063	-0.2621	2.5750	0.6273	
-2	A		RAP1 2SD (mutant)	TbRAP1_1_2SD		3	3	silent expression-site VSGs rise, at various levels	-1.3849	-1.0684	2.6313	5.9922	4.1039	0.2184	3.8421	-0.0210	minichromosomal VSGs
-3	A		RAP1 5A (mutant)	TbRAP1_1_5A		3	3	silent expression-site VSGs derepressed; ESAGs mixed	-2.0585	-0.9129	2.3613	5.8569	3.5183	0.0305	2.7389	-0.5675	minichromosomal VSGs
-4	A		PIP5Pase	PIP5Pase_1_KO	§	1	1	all silent expression-site VSGs, some ESAGs and array VSGs rise	-0.4877	0.0087	2.1322	5.6335	4.6304	0.4503	5.3683	0.0494	minichromosomal VSGs
-5	A		RAP1 dMyb (mutant)	TbRAP1_2_dMyb		3	3	VSG silencing lost: the Myb domain is essential	-0.6928	-0.7946	3.2633	7.7905	5.8469	0.3035	4.2100	1.0064	minichromosomal VSGs
-6	A		PP1-1	TbPP1one_1_RNAi48		3	3	readthrough; silent expression-site, metacyclic and array VSGs rise	-0.1937	-0.6603	2.1304	6.1301	5.1481	0.8221	3.1069	0.6524	
-7	A		RAP1	TbRAP1_1_KO		3	3	nearly all silent VSGs derepressed	-0.4324	-0.1722	2.4517	7.0679	4.8992	0.1103	3.1338	0.6849	minichromosomal VSGs
-8	B		VEX1 + VEX2	VEX1and2_1_RNAi24		3	3	silent expression sites derepressed, as after VEX2 knockdown alone	-0.4141	2.7526	5.2090	6.8996	6.0020	0.0769	0.0434	1.8726	minichromosomal VSGs, array VSGs
-9	B		VEX2	VEX2_1_RNAi24		3	3	silent expression sites derepressed; active-site ESAGs and procyclins rise	-0.6009	3.4985	5.0121	6.8116	4.8599	-0.0008	0.0649	2.5461	minichromosomal VSGs, array VSGs
-10	C		BDF3	BDF3_1_RNAi24		1	1	more silent VSGs transcribed, with insect-stage transcripts	-0.3851	2.3492	2.0699	1.8831	2.9366	0.0754	0.0936	4.3351	minichromosomal VSGs, array VSGs
-11	C		VEX1 (overexpression)	VEX1_1_Oe72	§	2	2	silencing of other VSGs fails; nontelomeric Pol I genes affected	-0.2597	1.7077	2.0948	4.0097	3.5628	0.0870	0.2494	4.1421	minichromosomal VSGs, array VSGs
-12	D		H3.V + H4.V	H3H4_2_KO48		3	3	silent expression-site VSGs rise, synergistically	-2.7419	-1.5534	0.8259	3.3138	6.8523	1.6233	0.1688	3.4305	array VSGs
-13	D		H3.V + H4.V + base J	H3H4_3_KO48		3	3	silent expression-site VSGs rise, synergistically	-2.5061	-1.5447	0.8164	3.0817	6.7274	0.8649	0.1727	3.8479	minichromosomal VSGs, array VSGs
-14	D		CAF-1b	CAF1b_1_RNAi24		2	2	silent VSGs and other Pol I genes derepressed	-0.4723	-0.6287	1.7863	3.2244	5.9475	0.1430	0.1692	1.9200	minichromosomal VSGs, array VSGs
-15	D		ATR	TbATR_2_RNAi36		3	3	170 silent VSG transcripts rise at 36 h	-0.6457	-0.8816	1.9893	3.6793	4.1499	0.1697	0.3836	1.7265	minichromosomal VSGs, array VSGs
-16	D		MCM-BP	MCMBP_1_KO48		4	4	array and silent expression-site VSGs rise; minichromosomal barely	-0.7028	-0.4116	0.7674	3.5242	4.1900	0.3145	0.4524	2.0263	minichromosomal VSGs, array VSGs
-17	E		ESB2	ESB2_1_RNAi24		6	5	active-site and some silent-site ESAGs rise; silent VSGs barely change	-0.2793	2.7502	0.6859	-0.0854	0.9629	0.0000	0.0000	0.9842	minichromosomal VSGs, array VSGs
-18	E		ESAP1	ESAP1_2_RNAi24		3	2	active-site and some silent-site ESAGs rise; silent VSGs barely change	-0.2350	2.4205	0.7345	-0.6364	0.7684	0.0000	0.0000	0.3947	minichromosomal VSGs, array VSGs
-19	E		ESB3	ESB3_1_RNAi24		3	3	active-site and some silent-site ESAGs rise; silent VSGs barely change	-0.1042	2.5676	0.7334	-0.6981	0.8203	0.0000	0.0000	0.4146	minichromosomal VSGs, array VSGs
-20	F		BMH-21 (drug)	G4ligand_3_Drug4hBMH21		4	4	control · the paper reports affected genes mostly fall (Pol I inhibition?); no VSG named	-0.6036	-2.4852	-0.2534	-0.6070	-0.1697	-0.0427	0.0000	-0.8165	minichromosomal VSGs, array VSGs
-21	F		CX-5461 (drug)	G4ligand_3_Drug4hCX5461		4	4	control · the paper reports affected genes mostly fall (Pol I inhibition?); no VSG named	-0.6516	-2.6856	-0.3672	-0.6181	-0.5938	-0.0427	0.0000	-1.4033	minichromosomal VSGs, array VSGs
-22	F		DFO (medium)	DFO_1_DFO		1	1	control · the paper reports transferrin receptor and RBP5 mRNA rise; no VSG named	0.0414	0.3163	0.1006	-0.0280	0.0903	0.0003	0.0000	0.5844	minichromosomal VSGs, array VSGs
-23	F		transferrin receptor	TFR_1_RNAi24		1	1	control · the paper reports forty genes change, seven VSG-related from silent sites	-0.0761	0.2943	0.0038	0.4266	0.5111	-0.0094	0.0069	0.8933	minichromosomal VSGs, array VSGs
-24	F		ESB2 (overexpression)	ESB2_2_Oe72		3	3	ESAGs of the active site fall	-0.2355	-0.7112	0.1597	0.3348	0.0433	0.0072	0.0000	0.1999	minichromosomal VSGs, array VSGs
-25	F		TbFOP	TbFOP_1_RNAi48		3	3	control · the paper reports little effect on active and silent VSGs	-0.0627	-0.5972	-0.0890	-0.1387	0.4513	0.0000	0.0000	0.1756	ESAGs of the other sites, minichromosomal VSGs, array VSGs
-26	F		CMT1	TbCMT1_1_KO		1	1	control · the paper reports active VSG unchanged; rare VSGs vary both ways	0.3290	-0.0367	-0.0470	0.0866	-0.0832	0.0000	0.0000	-0.4835	minichromosomal VSGs, array VSGs
-27	F		RNase H1	RNaseH1_1_KO		1	1	some silent VSGs rise; VSG switching more frequent	-0.1048	-0.0325	0.0614	0.3422	0.1248	0.0000	0.0000	0.0081	minichromosomal VSGs, array VSGs
-28	F		H4.V + base J	H3H4_1_KOH4J		3	3	control · the paper reports no change in VSG silencing	-0.6639	0.4083	0.1234	0.0523	-0.3872	0.0000	0.0000	1.6617	ESAGs of the other sites, minichromosomal VSGs, array VSGs
-29	F		RBP10	RBP10_2_RNAi15	‡	2	2	control · the paper reports shift towards procyclic-form mRNAs; no VSG named	-0.7873	-0.0323	-0.1965	-0.2441	-0.2155	0.0000	0.0000	1.7859	minichromosomal VSGs, array VSGs
-30	F		base J	H3H4_1_KOJ2		3	3	control · the paper reports no change in VSG silencing	-1.0067	0.3501	0.0000	-1.1433	-1.6946	0.0000	0.0000	-0.2108	ESAGs of the other sites, minichromosomal VSGs, array VSGs
-31	F		CFB2	CFB2_1_RNAi9		2	2	selective loss of the active VSG mRNA	-1.4996	0.0635	0.0205	-0.7616	-1.2410	0.0000	0.0000	-0.0485	minichromosomal VSGs, array VSGs
-32	F		H4.V	H3H4_1_KOH4		3	3	control · the paper reports no change in VSG silencing	-0.7242	0.1018	0.1437	-0.1870	-1.0368	0.0258	0.0000	0.4914	minichromosomal VSGs, array VSGs
-33	F		ESB2 nuclease mutant (overexpression)	ESB2_3_Oe72mut		3	3	ESAGs of the active site rise	-0.2355	0.3851	0.0477	-0.6666	-0.3732	0.0009	0.0000	0.1867	minichromosomal VSGs, array VSGs
-34	F		IPMK	IPMK_1_KO36		1	1	cells: about 42% lose VSG-2; procyclic-form transcripts rise	-0.9542	0.0000	0.0164	-0.4437	-0.1794	-0.5811	0.0000	0.2048	minichromosomal VSGs, array VSGs
-35	G		VSG-2 (MCP tethering)	VSG2MCP_1_MCP12		1	1	VSG-2 mRNA rises; other telomeric VSGs not substantially derepressed	1.6217	-0.1564	0.1989	1.3913	2.2097	0.0000	0.0677	1.2086	minichromosomal VSGs, array VSGs
-36	G		PP1-7	TbPP1seven_1_RNAi48		3	3	control · the paper reports very little change	0.7042	-0.1437	-0.0112	0.9225	0.9539	0.1014	0.0000	-0.1837	minichromosomal VSGs, array VSGs
-37	G		BDF2	BDF2_2_KO48		2	2	silent expression-site and metacyclic VSGs rise	-0.0989	-0.1346	0.0000	1.3475	1.0845	0.0672	0.0618	0.3152	minichromosomal VSGs, array VSGs
-38	G		H3.V	H3H4_1_KOH3		3	3	silent VSGs rise	-0.3665	-0.4501	0.1645	1.5399	1.2045	0.1761	0.0000	0.0628	minichromosomal VSGs, array VSGs
-39	G		SNF2PH	SNF2PH_1_RNAi48	§	2	2	active VSG falls, against parental cells; selected silent VSGs rise	-0.0127	-0.0005	0.1295	0.4131	1.2003	0.0000	0.0000	0.7766	minichromosomal VSGs, array VSGs
-40	G		ZC3H40	ZC3H40_1_RNAi72		2	2	protein: silent VSG-6 derepressed	-0.2674	-0.0207	0.1977	1.1767	1.2688	0.0532	0.0000	0.7574	minichromosomal VSGs, array VSGs
-41	G		TbFOP (overexpression)	TbFOP_1_Oe24		3	3	silencing of several classes of silent VSGs perturbed	-0.7677	-0.0797	2.0003	1.2950	1.8558	0.2253	0.6198	3.1839	minichromosomal VSGs, array VSGs
-42	G		histone H1	H1_1_RNAi96		2	2	highlighted silent expression-site VSGs rise 18-fold on average	-0.8061	0.2268	0.8337	2.3807	1.3158	-0.1681	0.0000	1.5721	minichromosomal VSGs, array VSGs
-43	G		SET27	SET27_1_KO	‡	2	3	silent VSGs and transposon-associated genes derepressed	0.1985	1.1611	1.1914	2.5233	2.0514	0.0197	0.1896	1.3565	minichromosomal VSGs, array VSGs
-44	G		ESB1 (overexpression)	TbESB1_3_OE24		4	4	silent expression sites transcribed; active site similar	-0.2422	0.0532	1.7179	2.0912	3.0277	-0.0288	0.0000	-0.2519	minichromosomal VSGs, array VSGs
-45	G		ESBX (overexpression)	ESBX_3_Oe24		3	3	silent expression sites activated	-0.6912	-0.0091	0.0677	2.2723	3.4141	0.0000	0.0000	-0.0946	minichromosomal VSGs, array VSGs
-46	G		H3.V + base J	H3H4_1_KOH3J		3	3	silent VSGs rise in the double mutant	-0.1473	0.0451	0.3869	2.0466	2.3556	0.2724	0.0000	0.1770	minichromosomal VSGs, array VSGs
-47	G		VEX1	VEX1_6_RNAi72		1	1	silent expression sites derepressed	-0.0084	0.1230	0.5456	1.4510	3.1242	0.0000	0.0000	0.0860	minichromosomal VSGs, array VSGs
-48	G		RBP33	RBP33_1_RNAi48		3	3	metacyclic VSGs rise; expression-site VSGs barely change	-1.1221	0.0550	0.7453	0.5820	3.6176	0.1712	2.3891	1.3152	minichromosomal VSGs
-49	G		PNUTS	PNUTS_1_RNAi48		3	3	VSG silencing at expression sites lost; Pol II readthrough	-0.0737	0.0000	0.3412	1.9978	3.5394	0.1441	0.1968	1.7048	minichromosomal VSGs, array VSGs
-50	G		SAP	TbSAP_1_RNAi72		3	3	metacyclic VSGs rise	-0.1775	-0.0248	0.5110	1.1319	2.7297	0.0000	0.2247	1.1558	minichromosomal VSGs, array VSGs
-51	G		DRBD3	DRBD3_1_RNAi48DRBD3		3	3	control · the paper reports EP2 procyclin and procyclin-associated genes rise; no VSG named	-0.8842	0.1125	0.0569	0.4016	3.9974	0.0000	0.0425	1.9165	minichromosomal VSGs, array VSGs
-52	G		RNase H2A	RNaseH2A_2_RNAi36		2	2	four silent VSGs rise, active VSG unchanged, by RT-qPCR	-1.5131	-0.7294	0.4796	0.6455	2.7305	0.0993	0.1515	1.6626	minichromosomal VSGs, array VSGs
-53	H		ESB1	TbESB1_2_KO48	§	4	4	active-site VSG and ESAG transcripts fall	-2.6241	-6.6597	-0.6665	-0.9921	1.1383	0.0332	0.1488	1.6208	minichromosomal VSGs, array VSGs
-54	H		ESBX	ESBX_2_RNAi24		3	3	active expression site falls; silent sites activated	-2.5768	-4.4796	0.4560	1.2910	1.6863	0.0074	0.0172	1.7895	minichromosomal VSGs, array VSGs
-55	H		I-BET151 (drug)	BET151_1_Drug72h		1	1	silent VSGs rise; active site silenced from the telomere	-3.7268	-2.4832	-0.1029	-1.2049	2.9632	0.0000	0.0846	5.2603	minichromosomal VSGs, array VSGs
-56	H		VSG-2 (RNAi)	VSG2RNAi_1_RNAi12		1	1	VSG-2 mRNA falls; other telomeric VSGs not substantially derepressed	-4.3000	-0.2159	0.0495	1.2076	2.2553	0.1013	0.0515	1.2737	minichromosomal VSGs, array VSGs
+row	group	part	factor	comparison	marks	cell_line	cell_line_class	control_samples	treatment_samples	claim_label	active VSG	ESAGs of the active site	ESAGs of the other sites	silent expression-site VSGs	metacyclic VSGs	minichromosomal VSGs	array VSGs	procyclins	fewer_than_half_detected
+1	A		BDF3	BDF3_1_RNAi24		SM*	single marker	1	1	more silent VSGs transcribed, with insect-stage transcripts	-0.4365	2.1888	3.5222	1.7062	2.8758	0.0000	0.0000	4.2974	minichromosomal VSGs, array VSGs
+2	A		VEX1 (overexpression)	VEX1_1_Oe72	§	2T1 / WT	2T1	2	2	silencing of other VSGs fails; nontelomeric Pol I genes affected	-0.1602	1.4235	3.6951	3.9682	3.3662	0.0914	0.1770	4.2854	minichromosomal VSGs, array VSGs
+3	A		TbFOP (overexpression)	TbFOP_1_Oe24		2T1	2T1	3	3	silencing of several classes of silent VSGs perturbed	-0.7702	-0.4113	3.2492	1.1830	2.0075	0.2020	0.3683	3.0786	minichromosomal VSGs, array VSGs
+4	A		histone H1	H1_1_RNAi96		SM*	single marker	2	2	highlighted silent expression-site VSGs rise 18-fold on average	-0.7912	0.2938	2.5654	2.3455	0.9867	0.0000	0.0000	1.7359	minichromosomal VSGs, array VSGs
+5	A		SET27	SET27_1_KO	‡	WT	wild type	2	3	silent VSGs and transposon-associated genes derepressed	0.1996	1.3823	1.4309	2.4922	2.0542	0.0419	0.0997	1.4976	minichromosomal VSGs, array VSGs
+6	B		H3.V + H4.V	H3H4_2_KO48		SM	single marker	3	3	silent expression-site VSGs rise, synergistically	-2.7569	-1.4065	2.0324	3.2714	5.9165	1.5035	0.0698	3.8666	minichromosomal VSGs, array VSGs
+7	B		H3.V + H4.V + base J	H3H4_3_KO48		SM	single marker	3	3	silent expression-site VSGs rise, synergistically	-2.5349	-1.3096	2.0326	3.0640	6.1037	0.7669	0.0718	4.2940	minichromosomal VSGs, array VSGs
+8	B		MCM-BP	MCMBP_1_KO48		SM	single marker	4	4	array and silent expression-site VSGs rise; minichromosomal barely	-0.7036	-0.6138	1.6492	3.5333	3.5519	0.4130	0.3759	2.0461	minichromosomal VSGs, array VSGs
+9	B		ATR	TbATR_2_RNAi36		2T1	2T1	3	3	170 silent VSG transcripts rise at 36 h	-0.6454	-1.0028	3.6415	3.6843	3.9413	0.2052	0.2848	2.1739	minichromosomal VSGs, array VSGs
+10	B		CAF-1b	CAF1b_1_RNAi24		2T1	2T1	2	2	silent VSGs and other Pol I genes derepressed	-0.4528	-0.6647	3.9603	3.2038	5.8399	0.1806	0.0832	2.1565	minichromosomal VSGs, array VSGs
+11	C		VEX1 + VEX2	VEX1and2_1_RNAi24		2T1	2T1	3	3	silent expression sites derepressed, as after VEX2 knockdown alone	-0.4137	3.0296	7.2577	6.8957	5.9677	0.0854	0.0157	1.8442	minichromosomal VSGs, array VSGs
+12	C		VEX2	VEX2_1_RNAi24		2T1	2T1	3	3	silent expression sites derepressed; active-site ESAGs and procyclins rise	-0.5882	4.0789	6.7933	6.7775	4.8567	0.0701	0.0248	2.4834	minichromosomal VSGs, array VSGs
+13	D		PIP5Pase D360A/N362A (mutant)	PIP5Pase_2_D360A_N362A	†	SM	single marker	3	3	all silent expression-site VSGs rise	-1.8473	-2.2045	2.4485	3.7127	3.8667	0.1480	2.0944	0.3575	
+14	D		RAP1 2SD (mutant)	TbRAP1_1_2SD		SM	single marker	3	3	silent expression-site VSGs rise, at various levels	-1.2844	-1.0221	3.8826	5.9510	4.1054	0.0000	2.8872	-0.1359	minichromosomal VSGs
+15	D		RAP1 5A (mutant)	TbRAP1_1_5A		SM	single marker	3	3	silent expression-site VSGs derepressed; ESAGs mixed	-1.9429	-0.8758	3.5349	5.8319	3.5359	0.0000	1.9799	-0.6088	minichromosomal VSGs
+16	D		PIP5Pase	PIP5Pase_1_KO	§	SM	single marker	1	1	all silent expression-site VSGs, some ESAGs and array VSGs rise	-0.4762	0.3578	3.0300	5.5021	4.6175	0.0000	5.0156	0.2245	minichromosomal VSGs
+17	D		RAP1 dMyb (mutant)	TbRAP1_2_dMyb		SM	single marker	3	3	VSG silencing lost: the Myb domain is essential	-0.6808	-0.8686	4.4500	7.6344	5.6914	0.1720	3.4532	1.0655	minichromosomal VSGs
+18	D		PP1-1	TbPP1one_1_RNAi48		SM	single marker	3	3	readthrough; silent expression-site, metacyclic and array VSGs rise	-0.1786	-0.9631	2.8704	6.1882	5.1885	0.6409	2.4920	0.0537	minichromosomal VSGs
+19	D		RAP1	TbRAP1_1_KO		SM	single marker	3	3	nearly all silent VSGs derepressed	-0.4499	-0.2369	3.5504	6.8435	4.7500	0.0000	2.3115	0.6770	minichromosomal VSGs
+20	E		I-BET151 (drug)	BET151_1_Drug72h		L224	other	1	1	silent VSGs rise; active site silenced from the telomere	-3.7365	-2.6143	0.1835	-1.3185	2.9094	0.0000	0.0000	5.9721	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+21	E		ESB1	TbESB1_2_KO48	§	1339	other	4	4	active-site VSG and ESAG transcripts fall	-2.6318	-7.8594	-0.8832	-1.0095	1.1355	0.0169	0.0878	1.9618	minichromosomal VSGs, array VSGs
+22	E		ESBX	ESBX_2_RNAi24		2T1	2T1	3	3	active expression site falls; silent sites activated	-2.5764	-5.1723	1.8858	1.3701	1.6641	0.0000	0.0166	2.0745	minichromosomal VSGs, array VSGs
+23	F		VSG-2 (MCP tethering)	VSG2MCP_1_MCP12		2T1	2T1	1	1	VSG-2 mRNA rises; other telomeric VSGs not substantially derepressed	1.6008	-0.1156	0.1398	1.3698	2.0261	-0.0464	0.0000	1.3543	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+24	F		H3.V + base J	H3H4_1_KOH3J		SM	single marker	3	3	silent VSGs rise in the double mutant	-0.1427	-0.0864	0.4110	2.0305	1.8851	0.5197	0.0000	0.0584	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+25	F		BDF2	BDF2_2_KO48		SM*	single marker	2	2	silent expression-site and metacyclic VSGs rise	-0.0471	-0.4717	0.1369	1.2613	1.0553	0.0734	0.0000	0.4740	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+26	F		H3.V	H3H4_1_KOH3		SM	single marker	3	3	silent VSGs rise	-0.4181	-0.2628	0.1301	1.4283	1.1955	0.2070	0.0000	-0.0267	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+27	F		ZC3H40	ZC3H40_1_RNAi72		2T1	2T1	2	2	protein: silent VSG-6 derepressed	-0.2841	-0.0735	1.1044	1.0386	1.1239	0.0578	0.0000	0.7705	minichromosomal VSGs, array VSGs
+28	F		SNF2PH	SNF2PH_1_RNAi48	§	SM*	single marker	2	2	active VSG falls, against parental cells; selected silent VSGs rise	-0.0048	-0.0017	0.1832	0.4963	1.2088	0.0000	0.0000	0.9255	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+29	F		transferrin receptor	TFR_1_RNAi24		SM	single marker	1	1	control · the paper reports forty genes change, seven VSG-related from silent sites	-0.0687	0.6326	0.0122	0.4358	0.4946	0.0000	0.0000	0.9311	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+30	F		VSG-2 (RNAi)	VSG2RNAi_1_RNAi12		2T1	2T1	1	1	VSG-2 mRNA falls; other telomeric VSGs not substantially derepressed	-4.2743	-0.1928	0.0558	1.1599	2.1090	0.1614	0.0000	1.6836	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+31	F		RNase H2A	RNaseH2A_2_RNAi36		2T1	2T1	2	2	four silent VSGs rise, active VSG unchanged, by RT-qPCR	-1.5313	-0.8881	1.0689	0.6401	2.7127	0.0839	0.0839	2.1627	minichromosomal VSGs, array VSGs
+32	F		DRBD3	DRBD3_1_RNAi48DRBD3		SM	single marker	3	3	control · the paper reports EP2 procyclin and procyclin-associated genes rise; no VSG named	-0.8955	0.3100	0.1153	0.3349	3.9735	0.0000	0.0000	1.6640	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+33	F		RBP33	RBP33_1_RNAi48		SM	single marker	3	3	metacyclic VSGs rise; expression-site VSGs barely change	-1.1252	-0.1701	1.0700	-0.2195	3.5881	0.1104	1.6450	1.2720	ESAGs of the other sites, minichromosomal VSGs
+34	F		ESB1 (overexpression)	TbESB1_3_OE24		1339	other	4	4	silent expression sites transcribed; active site similar	-0.2421	0.0279	2.7177	2.0180	3.0448	-0.0336	0.0000	-0.2592	minichromosomal VSGs, array VSGs
+35	F		ESBX (overexpression)	ESBX_3_Oe24		2T1	2T1	3	3	silent expression sites activated	-0.7324	-0.0230	0.4105	2.1585	3.1415	0.0000	0.0000	-0.0403	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+36	F		PNUTS	PNUTS_1_RNAi48		SM	single marker	3	3	VSG silencing at expression sites lost; Pol II readthrough	-0.0810	-0.1430	0.7162	1.8234	3.5611	0.1487	0.1421	1.8068	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+37	F		SAP	TbSAP_1_RNAi72		SM	single marker	3	3	metacyclic VSGs rise	-0.1948	0.0032	1.0762	1.0467	2.6991	0.0000	0.1228	1.1720	minichromosomal VSGs, array VSGs
+38	F		VEX1	VEX1_6_RNAi72		1339	other	1	1	silent expression sites derepressed	-0.0095	0.1119	1.3671	1.4217	3.1475	0.0000	0.0000	0.1298	minichromosomal VSGs, array VSGs
+39	G		ESB2	ESB2_1_RNAi24		2T1	2T1	6	5	active-site and some silent-site ESAGs rise; silent VSGs barely change	-0.3145	3.2168	0.4620	-0.0460	0.8969	0.0000	0.0000	1.0735	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+40	G		ESAP1	ESAP1_2_RNAi24		2T1	2T1	3	2	active-site and some silent-site ESAGs rise; silent VSGs barely change	-0.2873	2.9016	0.3275	-0.6740	0.8510	0.0000	0.0000	0.4407	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+41	G		ESB3	ESB3_1_RNAi24		2T1	2T1	3	3	active-site and some silent-site ESAGs rise; silent VSGs barely change	-0.1112	3.0275	0.4037	-0.6827	0.8634	0.0000	0.0000	0.5133	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+42	H		BMH-21 (drug)	G4ligand_3_Drug4hBMH21		WT	wild type	4	4	control · the paper reports affected genes mostly fall (Pol I inhibition?); no VSG named	-0.6019	-2.5926	-0.1592	-0.6495	-0.2231	0.0000	0.0000	-0.9582	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+43	H		CX-5461 (drug)	G4ligand_3_Drug4hCX5461		WT	wild type	4	4	control · the paper reports affected genes mostly fall (Pol I inhibition?); no VSG named	-0.6557	-2.7028	-0.2469	-0.6426	-0.6210	0.0000	0.0000	-1.3313	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+44	H		PP1-7	TbPP1seven_1_RNAi48		SM	single marker	3	3	control · the paper reports very little change	0.7320	-0.0734	0.1067	1.0465	0.5603	0.1455	0.0000	-0.2585	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+45	H		CMT1	TbCMT1_1_KO		SM	single marker	1	1	control · the paper reports active VSG unchanged; rare VSGs vary both ways	0.3374	-0.7236	0.0000	0.0000	-0.0838	0.0000	0.0000	-0.8567	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+46	H		ESB2 (overexpression)	ESB2_2_Oe72		2T1	2T1	3	3	ESAGs of the active site fall	-0.2601	-0.7204	0.1184	0.3329	0.0259	0.0157	0.0000	0.1898	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+47	H		TbFOP	TbFOP_1_RNAi48		2T1	2T1	3	3	control · the paper reports little effect on active and silent VSGs	-0.0433	-0.6141	-0.0410	-0.0500	0.8282	0.0000	0.0000	0.1796	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+48	H		IPMK	IPMK_1_KO36		SM	single marker	1	1	cells: about 42% lose VSG-2; procyclic-form transcripts rise	-0.9686	-0.0816	0.0000	-0.4787	-0.1883	-1.1831	0.0000	0.4515	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+49	H		ESB2 nuclease mutant (overexpression)	ESB2_3_Oe72mut		2T1	2T1	3	3	ESAGs of the active site rise	-0.2546	0.3397	-0.1139	-0.5994	-0.3705	0.0000	0.0000	0.2003	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+50	H		DFO (medium)	DFO_1_DFO		SM	single marker	1	1	control · the paper reports transferrin receptor and RBP5 mRNA rise; no VSG named	0.0406	0.1362	0.0706	-0.0128	0.1452	0.0000	0.0000	0.5204	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+51	H		RNase H1	RNaseH1_1_KO		WT	wild type	1	1	some silent VSGs rise; VSG switching more frequent	-0.1101	0.0116	0.0347	0.0934	0.0509	0.0000	0.0000	-0.0060	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+52	H		H4.V + base J	H3H4_1_KOH4J		SM	single marker	3	3	control · the paper reports no change in VSG silencing	-0.6683	0.5666	0.0681	0.0575	-0.3494	0.0000	0.0000	2.0663	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+53	H		RBP10	RBP10_2_RNAi15	‡	TetR	other	2	2	control · the paper reports shift towards procyclic-form mRNAs; no VSG named	-0.7819	-0.1455	0.0000	-0.0284	-0.1522	0.0000	0.0000	2.1007	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+54	H		H4.V	H3H4_1_KOH4		SM	single marker	3	3	control · the paper reports no change in VSG silencing	-0.6837	0.2998	0.1880	-0.1704	-0.9988	0.0650	0.0000	0.6581	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+55	H		base J	H3H4_1_KOJ2		SM	single marker	3	3	control · the paper reports no change in VSG silencing	-1.0643	0.6872	-0.0737	-0.9400	-1.6929	0.0000	0.0000	0.0485	ESAGs of the other sites, minichromosomal VSGs, array VSGs
+56	H		CFB2	CFB2_1_RNAi9		SM*	single marker	2	2	selective loss of the active VSG mRNA	-1.5003	0.1067	0.0000	-0.7794	-1.0345	0.0000	0.0000	-0.0542	ESAGs of the other sites, minichromosomal VSGs, array VSGs

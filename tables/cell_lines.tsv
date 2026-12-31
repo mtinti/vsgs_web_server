@@ -1,0 +1,80 @@
+comparison	factor	pmid	class	shown	cell_line	source	evidence	t7_polymerase	note
+TbATR_2_RNAi36	ATR	31968257	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 31968257, Methods	documented	not stated	
+TbATR_1_RNAi24	ATR	31968257	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 31968257, Methods	documented	not stated	
+H3H4_1_KOJ2	base J	34722526	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 34722526, Strains and Plasmids	documented	stated	
+H3_1_KOJ	base J	26796638	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 26796638, methods	documented	stated	
+BDF2_2_KO48	BDF2	26646171	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 26646171, Culture Methods and Strains	inferred	not stated, seen in the reads	The methods do not state the line of this experiment. The reads of T7 RNA polymerase fit a single-marker line. The methods make a single-marker line likely for BDF2 and BDF3. The paper also uses the line L224.
+BDF2_1_KO48	BDF2	26646171	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 26646171, Culture Methods and Strains	inferred	not stated, seen in the reads	The methods do not state the line of this experiment. The reads of T7 RNA polymerase fit a single-marker line. The methods make a single-marker line likely for BDF2 and BDF3. The paper also uses the line L224.
+BDF3_1_RNAi24	BDF3	26646171	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 26646171, Culture Methods and Strains	inferred	not stated, seen in the reads	The methods do not state the line of this experiment. The reads of T7 RNA polymerase fit a single-marker line. The methods make a single-marker line likely for BDF2 and BDF3. The paper also uses the line L224.
+G4ligand_3_Drug4hBMH21	BMH-21 (drug)	42376815	wild type	WT	Lister 427 wild type (unmodified)	PMID 42376815, Cell cultures	documented	not stated	
+CAF1b_1_RNAi24	CAF-1b	31289266	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 31289266, Methods	documented	not stated	
+CFB2_1_RNAi9	CFB2	33783358	single marker	SM	Lister 427 SM derivative (gift from Rudenko)	PMID 33783358, T. brucei growth	inferred	not stated, seen in the reads	The methods do not state the line of this experiment. The reads of T7 RNA polymerase fit a single-marker line. The methods name the single-marker line among several lines, and they do not say which line gave the clone of the RNA-seq.
+TbCMT1_1_KO	CMT1	30040830	single marker	SM	Lister 427 SM (BEI NR-42011)	PMID 30040830, Methods	documented	stated	
+G4ligand_3_Drug4hCX5461	CX-5461 (drug)	42376815	wild type	WT	Lister 427 wild type (unmodified)	PMID 42376815, Cell cultures	documented	not stated	
+DFO_1_DFO	DFO (medium)	34161395	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 34161395, BSF cell culture	documented	stated	
+DRBD3_1_RNAi48DRBD3	DRBD3	41196429	single marker	SM	Lister 427 SM S16 (Wirtz et al. 1999)	PMID 41196429, Trypanosome culture	documented	stated	
+ESAP1_2_RNAi24	ESAP1	41912648	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41912648, T. brucei growth	documented	not stated	
+TbESB1_2_KO48	ESB1	35879525	other	1339	Lister 427 BSF 1339 (pJ1339 T7/TetR/Cas9)	PMID 35879525, Parasite strains	documented	stated, not seen in the reads	The methods state T7 RNA polymerase, Tet repressor and Cas9 from pJ1339. With end-to-end alignment no read lies on the T7 polymerase marker of the reference. The earlier counts, from local alignment, had 9 to 12 reads per million there. So the polymerase gene of pJ1339 probably differs in sequence from the marker. Not tested.
+TbESB1_1_RNAi24	ESB1	35879525	other	1339	Lister 427 BSF 1339 (pJ1339 T7/TetR/Cas9)	PMID 35879525, Parasite strains	documented	stated, not seen in the reads	The methods state T7 RNA polymerase, Tet repressor and Cas9 from pJ1339. With end-to-end alignment no read lies on the T7 polymerase marker of the reference. The earlier counts, from local alignment, had 9 to 12 reads per million there. So the polymerase gene of pJ1339 probably differs in sequence from the marker. Not tested.
+TbESB1_3_OE24	ESB1 (overexpression)	35879525	other	1339	Lister 427 BSF 1339 (pJ1339 T7/TetR/Cas9)	PMID 35879525, Parasite strains	documented	stated, not seen in the reads	The methods state T7 RNA polymerase, Tet repressor and Cas9 from pJ1339. With end-to-end alignment no read lies on the T7 polymerase marker of the reference. The earlier counts, from local alignment, had 9 to 12 reads per million there. So the polymerase gene of pJ1339 probably differs in sequence from the marker. Not tested.
+ESB2_1_RNAi24	ESB2	41912648	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41912648, T. brucei growth	documented	not stated	
+ESB2_2_Oe72	ESB2 (overexpression)	41912648	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41912648, T. brucei growth	documented	not stated	
+ESB2_3_Oe72mut	ESB2 nuclease mutant (overexpression)	41912648	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41912648, T. brucei growth	documented	not stated	
+ESB3_1_RNAi24	ESB3	41912648	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41912648, T. brucei growth	documented	not stated	
+ESBX_2_RNAi24	ESBX	41632842	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41632842, Growth and Manipulation	documented	not stated	
+ESBX_1_RNAi12	ESBX	41632842	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41632842, Growth and Manipulation	documented	not stated	
+ESBX_3_Oe24	ESBX (overexpression)	41632842	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41632842, Growth and Manipulation	documented	not stated	
+H3H4_1_KOH3	H3.V	34722526	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 34722526, Strains and Plasmids	documented	stated	
+H3_1_KOH3	H3.V	26796638	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 26796638, methods	documented	stated	
+H3H4_1_KOH3J	H3.V + base J	34722526	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 34722526, Strains and Plasmids	documented	stated	
+H3_1_KOH3J	H3.V + base J	26796638	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 26796638, methods	documented	stated	
+H3H4_2_KO48	H3.V + H4.V	34722526	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 34722526, Strains and Plasmids	documented	stated	
+H3H4_3_KO48	H3.V + H4.V + base J	34722526	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 34722526, Strains and Plasmids	documented	stated	
+H3H4_1_KOH4	H4.V	34722526	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 34722526, Strains and Plasmids	documented	stated	
+H3H4_1_KOH4J	H4.V + base J	34722526	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 34722526, Strains and Plasmids	documented	stated	
+H1_1_RNAi96	histone H1	24946224	single marker	SM	Lister 427 SM derivative (PL1S, Yang et al. 2009)	PMID 24946224, Cell-lines and growth	inferred	not stated, seen in the reads	The methods do not state the line of this experiment. The reads of T7 RNA polymerase fit a single-marker line. The methods name the line PL1S. The line PL1 that they cite derives from the single-marker line, and the origin of PL1S is not certain.
+BET151_1_Drug72h	I-BET151 (drug)	26646171	other	L224	Lister 427 dual-BES marked (L224, VSG-3)	PMID 26646171, Culture Methods and Strains	documented	not stated	
+BET151_1_Drug3h	I-BET151 (drug)	26646171	other	L224	Lister 427 dual-BES marked (L224, VSG-3)	PMID 26646171, Culture Methods and Strains	documented	not stated	
+BET151_1_Drug6h	I-BET151 (drug)	26646171	other	L224	Lister 427 dual-BES marked (L224, VSG-3)	PMID 26646171, Culture Methods and Strains	documented	not stated	
+BET151_1_Drug12h	I-BET151 (drug)	26646171	other	L224	Lister 427 dual-BES marked (L224, VSG-3)	PMID 26646171, Culture Methods and Strains	documented	not stated	
+BET151_1_Drug24h	I-BET151 (drug)	26646171	other	L224	Lister 427 dual-BES marked (L224, VSG-3)	PMID 26646171, Culture Methods and Strains	documented	not stated	
+BET151_1_Drug48h	I-BET151 (drug)	26646171	other	L224	Lister 427 dual-BES marked (L224, VSG-3)	PMID 26646171, Culture Methods and Strains	documented	not stated	
+IPMK_1_KO36	IPMK	29514930	single marker	SM	SM427 (Wirtz et al. 1999 via Cestari & Stuart 2015)	PMID 29514930, Cell culture	documented	stated	
+IPMK_1_KOrep3	IPMK	29514930	single marker	SM	SM427 (Wirtz et al. 1999 via Cestari & Stuart 2015)	PMID 29514930, Cell culture	documented	stated	
+MCMBP_1_KO48	MCM-BP	30407533	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 30407533, Methods	documented	stated	
+MCMBP_1_KO24	MCM-BP	30407533	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 30407533, Methods	documented	stated	
+PIP5Pase_1_KO	PIP5Pase	30420356	single marker	SM	SM427 CN62 (Wirtz et al. 1999 via Cestari & Stuart 2015)	PMID 30420356, Methods p. 17	documented	stated	
+PIP5Pase_2_D360A_N362A	PIP5Pase D360A/N362A (mutant)	38019264	single marker	SM	SM427 CN62 (Wirtz et al. 1999 via Cestari & Stuart 2015)	PMID 38019264, Methods p. 11	documented	stated	
+PNUTS_1_RNAi48	PNUTS	32084124	single marker	SM	Lister 427 SMC (Wirtz et al. 1999)	PMID 32084124, Parasite cell culture	documented	stated	
+TbPP1one_1_RNAi48	PP1-1	38783162	single marker	SM	Lister 427 SMC (Wirtz et al. 1999)	PMID 38783162, Parasite culture	documented	stated	
+TbPP1seven_1_RNAi48	PP1-7	38783162	single marker	SM	Lister 427 SMC (Wirtz et al. 1999)	PMID 38783162, Parasite culture	documented	stated	
+TbRAP1_1_KO	RAP1	32948591	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 32948591, Materials and Methods	documented	stated	
+TbRAP1_1_2SD	RAP1 2SD (mutant)	32948591	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 32948591, Materials and Methods	documented	stated	
+TbRAP1_1_5A	RAP1 5A (mutant)	32948591	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 32948591, Materials and Methods	documented	stated	
+TbRAP1_2_dMyb	RAP1 dMyb (mutant)	32102938	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 32102938, Materials and Methods	documented	stated	
+RBP10_2_RNAi15	RBP10	28800584	other	TetR	Lister 427 expressing the Tet repressor (Alibu et al. 2004)	PMID 28800584, Methods	documented	not stated, seen in the reads	The methods name the Tet repressor only. The runs carry reads of T7 RNA polymerase and of NEO.
+RBP33_1_RNAi48	RBP33	36454008	single marker	SM	Lister 427 SM S16 (Wirtz et al. 1999)	PMID 36454008, Trypanosome culture	documented	stated	
+RNaseH1_1_KO	RNase H1	30543624	wild type	WT	Lister 427 MITat1.2 WT (direct allele KO)	PMID 30543624, Methods	documented	not stated	
+RNaseH2A_2_RNAi36	RNase H2A	31350892	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 31350892, Cell line generation	documented	not stated	
+RNaseH2A_1_RNAi24	RNase H2A	31350892	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 31350892, Cell line generation	documented	not stated	
+TbSAP_1_RNAi72	SAP	33660774	single marker	SM	Lister 427 SM221 (Wirtz et al. 1999)	PMID 33660774, Strain generation	documented	stated	
+SET27_1_KO	SET27	36169304	wild type	WT	Lister 427 WT (YFP-RPB1, direct allele KO)	PMID 36169304, Cell lines	documented	not stated	
+SET27_1_sKO	SET27	36169304	wild type	WT	Lister 427 WT (YFP-RPB1, direct allele KO)	PMID 36169304, Cell lines	documented	not stated	
+SNF2PH_1_RNAi48	SNF2PH	31693280	single marker	SM	Lister 427 SM derivative (DRALI)	PMID 31693280, Strains and cell lines	inferred	not stated, seen in the reads	The methods do not state the line of this experiment. The reads of T7 RNA polymerase fit a single-marker line. The methods name the line DRALI, and they name the single-marker line as a separate control.
+TbFOP_1_RNAi48	TbFOP	43117028	2T1	2T1	Lister 427 2T1 with T7 RNA polymerase and Tet repressor (AMT2)	PMID 43117028, Methods	documented	stated	"The methods: ""All strains were generated in the AMT2 WT strain (the 2T1 background)"", which carries T7 RNA polymerase and a Tet repressor."
+TbFOP_1_Oe24	TbFOP (overexpression)	43117028	2T1	2T1	Lister 427 2T1 with T7 RNA polymerase and Tet repressor (AMT2)	PMID 43117028, Methods	documented	stated	"The methods: ""All strains were generated in the AMT2 WT strain (the 2T1 background)"", which carries T7 RNA polymerase and a Tet repressor."
+TFR_1_RNAi24	transferrin receptor	34161395	single marker	SM	Lister 427 SM (Wirtz et al. 1999)	PMID 34161395, BSF cell culture	documented	stated	
+VEX1_6_RNAi72	VEX1	35879525	other	1339	Lister 427 BSF 1339 (pJ1339 T7/TetR/Cas9)	PMID 35879525, Parasite strains	documented	stated, not seen in the reads	The methods state T7 RNA polymerase, Tet repressor and Cas9 from pJ1339. With end-to-end alignment no read lies on the T7 polymerase marker of the reference. The earlier counts, from local alignment, had 9 to 12 reads per million there. So the polymerase gene of pJ1339 probably differs in sequence from the marker. Not tested.
+VEX1_4_RNAi24	VEX1	35879525	other	1339	Lister 427 BSF 1339 (pJ1339 T7/TetR/Cas9)	PMID 35879525, Parasite strains	documented	stated, not seen in the reads	The methods state T7 RNA polymerase, Tet repressor and Cas9 from pJ1339. With end-to-end alignment no read lies on the T7 polymerase marker of the reference. The earlier counts, from local alignment, had 9 to 12 reads per million there. So the polymerase gene of pJ1339 probably differs in sequence from the marker. Not tested.
+VEX1_5_RNAi48	VEX1	35879525	other	1339	Lister 427 BSF 1339 (pJ1339 T7/TetR/Cas9)	PMID 35879525, Parasite strains	documented	stated, not seen in the reads	The methods state T7 RNA polymerase, Tet repressor and Cas9 from pJ1339. With end-to-end alignment no read lies on the T7 polymerase marker of the reference. The earlier counts, from local alignment, had 9 to 12 reads per million there. So the polymerase gene of pJ1339 probably differs in sequence from the marker. Not tested.
+VEX1_2_RNAi72	VEX1	27226299	2T1	2T1 / WT	2T1 treatment vs Lister 427 WT control	PMID 27226299, Methods & ENA PRJEB8747	documented	not stated	The treatment is a 2T1 line and the control is wild type Lister 427.
+VEX1_1_Oe72	VEX1 (overexpression)	27226299	2T1	2T1 / WT	2T1 treatment vs Lister 427 WT control	PMID 27226299, Methods & ENA PRJEB8747	documented	not stated	The treatment is a 2T1 line and the control is wild type Lister 427.
+VEX1and2_1_RNAi24	VEX1 + VEX2	31289266	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 31289266, Methods	documented	not stated	
+VEX1and2_1_RNAi48	VEX1 + VEX2	31289266	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 31289266, Methods	documented	not stated	
+VEX2_1_RNAi24	VEX2	31289266	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 31289266, Methods	documented	not stated	
+VEX2_1_RNAi48	VEX2	31289266	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 31289266, Methods	documented	not stated	
+VSG2MCP_1_MCP12	VSG-2 (MCP tethering)	41118571	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41118571, Trypanosome cell culture	documented	not stated	
+VSG2MCP_1_MCP8	VSG-2 (MCP tethering)	41118571	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41118571, Trypanosome cell culture	documented	not stated	
+VSG2RNAi_1_RNAi12	VSG-2 (RNAi)	41118571	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41118571, Trypanosome cell culture	documented	not stated	
+VSG2RNAi_1_RNAi8	VSG-2 (RNAi)	41118571	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 41118571, Trypanosome cell culture	documented	not stated	
+ZC3H40_1_RNAi72	ZC3H40	31127277	2T1	2T1	Lister 427 2T1 (Alsford et al. 2005)	PMID 31127277, Methods	documented	not stated	
