@@ -7,7 +7,7 @@ The script `build_site.py` of the analysis project writes these files. Do not ed
 - `all_comparisons.html`: every comparison of the same factors
 - `figures.html`: the figure by class and the figure by gene, with their legends
 - `genes.html`: the genes that the figures use
-- `target_pictures/`, `figures/`, `tables/`: the pictures, the figures and the tables that the pages link to
+- `target_pictures/`, `target_pictures_reference/`, `figures/`, `tables/`: the pictures of the two alignments, the figures and the tables that the pages link to
 
 Analysis version 3: counts of myRna-seq v1.0 on the reference tb927_plus_427_v1.0, 385 runs.
 
