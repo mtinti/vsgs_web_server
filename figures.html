@@ -105,8 +105,8 @@ table.plain .number { text-align: right; }
 The second gives the same rows gene by gene. The <a href="index.html">experiment table</a> holds the comparison behind each row, and the page
 <a href="genes.html">Genes</a> lists the genes of both figures.</p>
 
-<h2 id="by-class">Figure by class. 56 factors, grouped by the change of 8 classes of genes</h2>
-<figure><a href="figures/figure.png"><img src="figures/figure.png" alt="56 factors, grouped by the change of 8 classes of genes" width="3196" height="4275"></a></figure>
+<h2 id="by-class">Figure by class. 56 factors, grouped by the change of 7 of the 8 classes of genes</h2>
+<figure><a href="figures/figure.png"><img src="figures/figure.png" alt="56 factors, grouped by the change of 7 of the 8 classes of genes" width="3196" height="4275"></a></figure>
 <p class="words">Full size: <a href="figures/figure.png">PNG</a>, <a href="figures/figure.svg">SVG</a>. The SVG file names the font DejaVu Sans and does not hold the letters. A viewer without that font draws the texts in another font.</p>
 <div class="legend">
 <p>Each row is one factor: its place in the tree, its group and its 8 values. The figure computes no value.</p>
@@ -119,8 +119,9 @@ and the number in the cell is not cut. 9 of the 448 cells are beyond 6.</p>
 comparison, so the classes with "active", "silent" and "other" in their name hold other genes in a comparison with another active VSG or site.</p>
 <p><b>Small circle.</b> A small circle marks a cell where fewer than half of the genes of the class reach a mean of 1 CPM in the control or
 in the treatment. 133 of the 448 cells carry it. A value near 0 in such a cell says that the class is not measurable in this comparison.</p>
-<p><b>Tree and groups.</b> The distance between two factors is the Euclidean distance between their 8 values, and no class is scaled.
-Ward linkage builds the tree. The tree is cut into 9 groups, A to H. The number of groups is a choice of the project,
+<p><b>Tree and groups.</b> The distance between two factors is the Euclidean distance between their 7 values in the classes of the tree, and no class is scaled.
+The class minichromosomal VSGs is shown and does not enter the tree: a gene of the class is detected in 11 of the 56 factors.
+Ward linkage builds the tree. The tree is cut into 8 groups, A to H. The figure draws group D as the two parts of its highest branch point, D1 and D2. The number of groups is a choice of the project,
 not of a score. The groups depend on single rows and on the number of groups. A conclusion should rest on a branch and its height, not on a letter.</p>
 <p><b>Marks after the name of a factor.</b></p>
 <ul><li>† nanopore reads: a gene can count as detected on one or two reads: PIP5Pase D360A/N362A (mutant).</li><li>‡ the active expression site is not established: RBP10 and SET27.</li><li>§ the experiment table holds an open point on the runs: PIP5Pase, SNF2PH, ESB1 and VEX1 (overexpression).</li></ul>
@@ -147,11 +148,11 @@ The table repeats both lines.</p>
 <p class="words">The values of the figure as a table: <a href="tables/figure_rows.tsv">figure_rows.tsv</a>.</p>
 </div>
 
-<h2 id="by-gene">Figure by gene. The same 56 factors, gene by gene: 281 genes</h2>
-<figure><a href="figures/figure_by_gene.png"><img src="figures/figure_by_gene.png" alt="The same 56 factors, gene by gene: 281 genes" width="3226" height="3951"></a></figure>
+<h2 id="by-gene">Figure by gene. The same 56 factors, gene by gene: 286 genes in 281 columns</h2>
+<figure><a href="figures/figure_by_gene.png"><img src="figures/figure_by_gene.png" alt="The same 56 factors, gene by gene: 286 genes in 281 columns" width="3226" height="3951"></a></figure>
 <p class="words">Full size: <a href="figures/figure_by_gene.png">PNG</a>, <a href="figures/figure_by_gene.svg">SVG</a>. The SVG file names the font DejaVu Sans and does not hold the letters. A viewer without that font draws the texts in another font.</p>
 <div class="legend">
-<p>The rows, the tree, the groups and the marks are those of the figure by class. In place of the classes the figure has one column for each gene.</p>
+<p>The rows, the tree, the groups and the marks are those of the figure by class. In place of the classes the figure has one column for each gene. The column procyclins holds 6 genes: the analysis sums their reads.</p>
 <p><b>Cells.</b> A cell is the log2 change of one gene, treatment over control, from unique reads. The colours are those of the figure by class.
 No number is written.</p>
 <p><b>Columns.</b> A block of columns is a place in the genome, not a class of the figure by class. The classes "active" and "silent" depend on the
@@ -178,14 +179,15 @@ In the blocks metacyclic VSGs, minichromosomal VSGs, array VSGs and procyclins t
 <tr><td>metacyclic VSGs</td><td class="number">5</td></tr>
 <tr><td>minichromosomal VSGs</td><td class="number">5</td></tr>
 <tr><td>array VSGs</td><td class="number">168</td></tr>
-<tr><td>procyclins</td><td class="number">1</td></tr>
+<tr><td>procyclins</td><td class="number">6</td></tr>
 </tbody>
 </table>
 <p><b>Box.</b> A box marks the active site of each row: the ESAGs of the active expression site of the comparison, and its active VSG.
 51 of the 56 factors have the box on BES1 with VSG-2. The others:</p>
 <ul><li>PIP5Pase: VSG-2 and VSG-11, BES1 and BES15.</li><li>RBP10: VSG-9, BES1 (active site not established).</li><li>I-BET151 (drug): VSG-3, BES7.</li><li>histone H1: VSG-9, BES2.</li><li>SET27: VSG-1, BES15 (active site not established).</li></ul>
-<p><b>White.</b> A gene that is not detected in a comparison has a white cell. Detected means a mean of 1 CPM or more in the control or in the treatment.
-10,596 of the 15,681 cells are white. The change of such a gene still enters the value of its class in the figure by class.
+<p><b>White.</b> A cell is white when the gene has no read in the comparison, in the control and in the treatment: nothing was measured.
+3,637 of the 15,681 cells are white. A cell with reads has a colour, also when the gene is not detected: 6,959 cells have reads and a mean under 1 CPM in the control and in the treatment.
+The change of every gene, white or not, enters the value of its class in the figure by class.
 The column of VSG-1 has a cell only in the row of SET27, because no class holds the gene in the other rows. So 55 more places of the figure are white.</p>
 <p class="words">The genes of the columns, with their classes: <a href="genes.html">Genes</a>.</p>
 </div>
