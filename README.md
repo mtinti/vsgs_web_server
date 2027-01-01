@@ -9,7 +9,7 @@ The script `build_site.py` of the analysis project writes these files. Do not ed
 - `genes.html`: the genes that the figures use
 - `target_pictures/`, `target_pictures_reference/`, `figures/`, `tables/`: the pictures of the two alignments, the figures and the tables that the pages link to
 
-Analysis version 3: counts of myRna-seq v1.0 on the reference tb927_plus_427_v1.0, 385 runs.
+Analysis version 3: counts of nf-tryprnaseq 1.0.0 (DOI 10.5281/zenodo.25864158) on the reference tb927_plus_427_v1.0, 385 runs.
 
 The pages of the earlier version (2025) are `earlier_version.html`, `dashboard.html` and `scatter_plots/`, with their files in `css/`, `js/` and `data/`.
 The rest of this file describes that earlier version.
